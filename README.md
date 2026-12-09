@@ -28,18 +28,6 @@ Merged pull requests landed in these projects:
 | [first-contributions](https://github.com/firstcontributions/first-contributions) | firstcontributions | 1 |
 | [maglev](https://github.com/OneBusAway/maglev) | OneBusAway | 1 |
 
-### Merged PRs
-
-| PR | Project |
-| --- | --- |
-| [fix: honor encoding on JSONConverter sources](https://github.com/deepset-ai/haystack/pull/13973) | `deepset-ai/haystack` |
-| [Document API key enforcement for CDN deployments](https://github.com/OneBusAway/maglev/pull/1633) | `OneBusAway/maglev` |
-| [OCPBUGS-43976: agent: preserve agent-config contents during persistence](https://github.com/openshift/installer/pull/11097) | `openshift/installer` |
-| [Add sparse_checkout option to the Git step](https://github.com/buildbot/buildbot/pull/9223) | `buildbot/buildbot` |
-| [OCPBUGS-131042: agent: scope ICSP/IDMS mutual-exclusivity check to install workflow](https://github.com/openshift/installer/pull/10940) | `openshift/installer` |
-| [Fix GitLab OAuth group pagination](https://github.com/buildbot/buildbot/pull/9170) | `buildbot/buildbot` |
-| [docs: add Kundan Dhage to Contributors.md](https://github.com/firstcontributions/first-contributions/pull/122232) | `firstcontributions/first-contributions` |
-
 ---
 
 ## PRs in progress
@@ -60,4 +48,19 @@ Open pull requests currently under review:
 
 ---
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 04:14 UTC.</sub>
+<details>
+<summary><strong>Merged PRs</strong> (7) — click to expand</summary>
+
+| PR | Project |
+| --- | --- |
+| [fix: honor encoding on JSONConverter sources](https://github.com/deepset-ai/haystack/pull/13973) | `deepset-ai/haystack` |
+| [Document API key enforcement for CDN deployments](https://github.com/OneBusAway/maglev/pull/1633) | `OneBusAway/maglev` |
+| [OCPBUGS-43976: agent: preserve agent-config contents during persistence](https://github.com/openshift/installer/pull/11097) | `openshift/installer` |
+| [Add sparse_checkout option to the Git step](https://github.com/buildbot/buildbot/pull/9223) | `buildbot/buildbot` |
+| [OCPBUGS-131042: agent: scope ICSP/IDMS mutual-exclusivity check to install workflow](https://github.com/openshift/installer/pull/10940) | `openshift/installer` |
+| [Fix GitLab OAuth group pagination](https://github.com/buildbot/buildbot/pull/9170) | `buildbot/buildbot` |
+| [docs: add Kundan Dhage to Contributors.md](https://github.com/firstcontributions/first-contributions/pull/122232) | `firstcontributions/first-contributions` |
+
+</details>
+
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 05:01 UTC.</sub>
