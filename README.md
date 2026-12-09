@@ -1,8 +1,6 @@
 # Kundan Dhage
 
-Open source contributions — **OpenShift**, cloud-native, and AI tooling.
-
-> This dashboard updates automatically via GitHub Actions.
+Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 
 ---
 
@@ -49,7 +47,7 @@ Open pull requests currently under review:
 ---
 
 <details>
-<summary><strong>Merged PRs</strong> (7) — click to expand</summary>
+<summary><strong>Merged PRs</strong> (7) - click to expand</summary>
 
 | PR | Project |
 | --- | --- |
@@ -63,4 +61,4 @@ Open pull requests currently under review:
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 05:01 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 05:04 UTC.</sub>
