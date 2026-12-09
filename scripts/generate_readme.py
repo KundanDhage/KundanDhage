@@ -143,12 +143,6 @@ def build_readme(merged: list[dict], open_prs: list[dict]) -> str:
             lines.append(
                 f"| [{name}](https://github.com/{full}) | {org_of(full)} | {count} |"
             )
-        lines += ["", "### Merged PRs", "", "| PR | Project |", "| --- | --- |"]
-        for p in merged:
-            full = repo_full_name(p)
-            title = esc(p.get("title") or f"#{p.get('number')}")
-            url = p.get("html_url", "")
-            lines.append(f"| [{title}]({url}) | `{full}` |")
     else:
         lines.append("_No merged upstream PRs found yet._")
 
@@ -175,10 +169,24 @@ def build_readme(merged: list[dict], open_prs: list[dict]) -> str:
     else:
         lines.append("_No open upstream PRs right now._")
 
+    # Full merged list — collapsed by default (optional)
+    lines += ["", "---", ""]
+    if merged:
+        lines += [
+            "<details>",
+            f"<summary><strong>Merged PRs</strong> ({len(merged)}) — click to expand</summary>",
+            "",
+            "| PR | Project |",
+            "| --- | --- |",
+        ]
+        for p in merged:
+            full = repo_full_name(p)
+            title = esc(p.get("title") or f"#{p.get('number')}")
+            url = p.get("html_url", "")
+            lines.append(f"| [{title}]({url}) | `{full}` |")
+        lines += ["", "</details>", ""]
+
     lines += [
-        "",
-        "---",
-        "",
         f"<sub>Counts exclude PRs on personal forks. Last updated: {now}.</sub>",
         "",
     ]
