@@ -1,0 +1,48 @@
+name: Update OSS dashboard
+
+on:
+  schedule:
+    # Every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  # Refresh soon after you open/close PRs (best-effort; still needs a push here or schedule)
+  repository_dispatch:
+    types: [refresh-oss]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-oss-dashboard
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USERNAME: KundanDhage
+          README_PATH: README.md
+        run: python3 scripts/generate_readme.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --staged --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "chore: refresh OSS contribution dashboard"
+          git push
