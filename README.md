@@ -11,6 +11,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | Merged PRs (upstream) | **7** |
 | Open PRs in progress | **9** |
 | Upstream projects touched | **12** |
+| Forks on my account | **23** |
 
 ---
 
@@ -64,4 +65,374 @@ Merged pull requests landed in these projects:
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 05:07 UTC.</sub>
+---
+
+## My forks
+
+Find and filter forks on GitHub:
+
+- [Browse forks](https://github.com/KundanDhage?tab=repositories&q=&type=fork)
+- [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
+
+<details>
+<summary>Click to expand fork list (23)</summary>
+
+| Fork | Upstream | Work branches |
+| --- | --- | --- |
+| [adk-python](https://github.com/KundanDhage/adk-python) | [`google/adk-python`](https://github.com/google/adk-python) | [`fix/8378-conversation-termination-reason`](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) |
+| [Agent_Guard-SDK](https://github.com/KundanDhage/Agent_Guard-SDK) | [`RugvedBorgaonkar2003/Agent_Guard-SDK`](https://github.com/RugvedBorgaonkar2003/Agent_Guard-SDK) | [branches](https://github.com/KundanDhage/Agent_Guard-SDK/branches) |
+| [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [branches](https://github.com/KundanDhage/api/branches) |
+| [Bollywood-Data](https://github.com/KundanDhage/Bollywood-Data) | [`BollywoodData/Bollywood-Data`](https://github.com/BollywoodData/Bollywood-Data) | [branches](https://github.com/KundanDhage/Bollywood-Data/branches) |
+| [buildbot](https://github.com/KundanDhage/buildbot) | [`buildbot/buildbot`](https://github.com/buildbot/buildbot) | [`kundandhage-mysql-properties-longtext`](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext), [`kundandhage-git-export-subtree-tests`](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests), [`kundandhage-fix-gitlab-group-pagination`](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination) |
+| [calico](https://github.com/KundanDhage/calico) | [`projectcalico/calico`](https://github.com/projectcalico/calico) | [branches](https://github.com/KundanDhage/calico/branches) |
+| [cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator) | [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator) | [`fix-awscluster-public-subnets`](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) |
+| [cluster-image-registry-operator](https://github.com/KundanDhage/cluster-image-registry-operator) | [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator) | [branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches) |
+| [coredns](https://github.com/KundanDhage/coredns) | [`coredns/coredns`](https://github.com/coredns/coredns) | [`kundandhage-update-go-toolchain`](https://github.com/KundanDhage/coredns/tree/kundandhage-update-go-toolchain) |
+| [first-contributions](https://github.com/KundanDhage/first-contributions) | [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions) | [`first_brach_demo`](https://github.com/KundanDhage/first-contributions/tree/first_brach_demo) |
+| [flagger](https://github.com/KundanDhage/flagger) | [`fluxcd/flagger`](https://github.com/fluxcd/flagger) | [`kundandhage-allow-keda-zero-replicas`](https://github.com/KundanDhage/flagger/tree/kundandhage-allow-keda-zero-replicas) |
+| [haystack](https://github.com/KundanDhage/haystack) | [`deepset-ai/haystack`](https://github.com/deepset-ai/haystack) | [`fix/json-converter-encoding`](https://github.com/KundanDhage/haystack/tree/fix%2Fjson-converter-encoding) |
+| [helm](https://github.com/KundanDhage/helm) | [`helm/helm`](https://github.com/helm/helm) | [`kundandhage-delete-ignore-keep-policy`](https://github.com/KundanDhage/helm/tree/kundandhage-delete-ignore-keep-policy) |
+| [hive](https://github.com/KundanDhage/hive) | [`openshift/hive`](https://github.com/openshift/hive) | [branches](https://github.com/KundanDhage/hive/branches) |
+| [installer](https://github.com/KundanDhage/installer) | [`openshift/installer`](https://github.com/openshift/installer) | [`agent-persist-agent-config-file-data`](https://github.com/KundanDhage/installer/tree/agent-persist-agent-config-file-data), [`RFE-9944-scope-icsp-idms-check`](https://github.com/KundanDhage/installer/tree/RFE-9944-scope-icsp-idms-check) |
+| [kubevirt](https://github.com/KundanDhage/kubevirt) | [`kubevirt/kubevirt`](https://github.com/kubevirt/kubevirt) | [`fix/virt-launcher-default-seccomp-runtime-default`](https://github.com/KundanDhage/kubevirt/tree/fix%2Fvirt-launcher-default-seccomp-runtime-default) |
+| [lightspeed-agentic-operator](https://github.com/KundanDhage/lightspeed-agentic-operator) | [`openshift/lightspeed-agentic-operator`](https://github.com/openshift/lightspeed-agentic-operator) | [branches](https://github.com/KundanDhage/lightspeed-agentic-operator/branches) |
+| [maglev](https://github.com/KundanDhage/maglev) | [`OneBusAway/maglev`](https://github.com/OneBusAway/maglev) | [`verify-trips-for-location`](https://github.com/KundanDhage/maglev/tree/verify-trips-for-location), [`trips-for-location`](https://github.com/KundanDhage/maglev/tree/trips-for-location), [`specs`](https://github.com/KundanDhage/maglev/tree/specs), [`refactor/typed-trip-details-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-trip-details-tests), [`refactor/typed-shapes-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-shapes-tests), [`refactor/typed-id-list-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-id-list-tests), [`refactor/typed-entry-response`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-entry-response), [`refactor/typed-arrivals-and-departures-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-arrivals-and-departures-tests), [+21 more](https://github.com/KundanDhage/maglev/branches) |
+| [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
+| [openshift-docs](https://github.com/KundanDhage/openshift-docs) | [`openshift/openshift-docs`](https://github.com/openshift/openshift-docs) | [branches](https://github.com/KundanDhage/openshift-docs/branches) |
+| [pipecd](https://github.com/KundanDhage/pipecd) | [`pipe-cd/pipecd`](https://github.com/pipe-cd/pipecd) | [branches](https://github.com/KundanDhage/pipecd/branches) |
+| [pydantic-ai](https://github.com/KundanDhage/pydantic-ai) | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | [`fix/tool-output-limits-attachments`](https://github.com/KundanDhage/pydantic-ai/tree/fix%2Ftool-output-limits-attachments) |
+| [smolagents](https://github.com/KundanDhage/smolagents) | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | [`fix/run-result-token-usage-reset-false`](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false), [`fix/litellm-retired-default-model`](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) |
+
+### Pick a fork (branches)
+
+<details>
+<summary><code>adk-python</code> ← google/adk-python (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/adk-python](https://github.com/KundanDhage/adk-python)
+- Upstream: [`google/adk-python`](https://github.com/google/adk-python)
+- Default: [`main`](https://github.com/KundanDhage/adk-python/tree/main)
+- All branches: [https://github.com/KundanDhage/adk-python/branches](https://github.com/KundanDhage/adk-python/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix/8378-conversation-termination-reason` | [tree](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) · [compare](https://github.com/KundanDhage/adk-python/compare/main...fix%2F8378-conversation-termination-reason) |
+
+</details>
+
+<details>
+<summary><code>Agent_Guard-SDK</code> ← RugvedBorgaonkar2003/Agent_Guard-SDK (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/Agent_Guard-SDK](https://github.com/KundanDhage/Agent_Guard-SDK)
+- Upstream: [`RugvedBorgaonkar2003/Agent_Guard-SDK`](https://github.com/RugvedBorgaonkar2003/Agent_Guard-SDK)
+- Default: [`main`](https://github.com/KundanDhage/Agent_Guard-SDK/tree/main)
+- All branches: [https://github.com/KundanDhage/Agent_Guard-SDK/branches](https://github.com/KundanDhage/Agent_Guard-SDK/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>api</code> ← openshift/api (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/api](https://github.com/KundanDhage/api)
+- Upstream: [`openshift/api`](https://github.com/openshift/api)
+- Default: [`master`](https://github.com/KundanDhage/api/tree/master)
+- All branches: [https://github.com/KundanDhage/api/branches](https://github.com/KundanDhage/api/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>Bollywood-Data</code> ← BollywoodData/Bollywood-Data (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/Bollywood-Data](https://github.com/KundanDhage/Bollywood-Data)
+- Upstream: [`BollywoodData/Bollywood-Data`](https://github.com/BollywoodData/Bollywood-Data)
+- Default: [`master`](https://github.com/KundanDhage/Bollywood-Data/tree/master)
+- All branches: [https://github.com/KundanDhage/Bollywood-Data/branches](https://github.com/KundanDhage/Bollywood-Data/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>buildbot</code> ← buildbot/buildbot (4 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/buildbot](https://github.com/KundanDhage/buildbot)
+- Upstream: [`buildbot/buildbot`](https://github.com/buildbot/buildbot)
+- Default: [`master`](https://github.com/KundanDhage/buildbot/tree/master)
+- All branches: [https://github.com/KundanDhage/buildbot/branches](https://github.com/KundanDhage/buildbot/branches)
+
+| Branch | Open |
+| --- | --- |
+| `kundandhage-mysql-properties-longtext` | [tree](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext) · [compare](https://github.com/KundanDhage/buildbot/compare/master...kundandhage-mysql-properties-longtext) |
+| `kundandhage-git-export-subtree-tests` | [tree](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests) · [compare](https://github.com/KundanDhage/buildbot/compare/master...kundandhage-git-export-subtree-tests) |
+| `kundandhage-fix-gitlab-group-pagination` | [tree](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination) · [compare](https://github.com/KundanDhage/buildbot/compare/master...kundandhage-fix-gitlab-group-pagination) |
+
+</details>
+
+<details>
+<summary><code>calico</code> ← projectcalico/calico (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/calico](https://github.com/KundanDhage/calico)
+- Upstream: [`projectcalico/calico`](https://github.com/projectcalico/calico)
+- Default: [`master`](https://github.com/KundanDhage/calico/tree/master)
+- All branches: [https://github.com/KundanDhage/calico/branches](https://github.com/KundanDhage/calico/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>cluster-capi-operator</code> ← openshift/cluster-capi-operator (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator)
+- Upstream: [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator)
+- Default: [`main`](https://github.com/KundanDhage/cluster-capi-operator/tree/main)
+- All branches: [https://github.com/KundanDhage/cluster-capi-operator/branches](https://github.com/KundanDhage/cluster-capi-operator/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix-awscluster-public-subnets` | [tree](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) · [compare](https://github.com/KundanDhage/cluster-capi-operator/compare/main...fix-awscluster-public-subnets) |
+
+</details>
+
+<details>
+<summary><code>cluster-image-registry-operator</code> ← openshift/cluster-image-registry-operator (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/cluster-image-registry-operator](https://github.com/KundanDhage/cluster-image-registry-operator)
+- Upstream: [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator)
+- Default: [`main`](https://github.com/KundanDhage/cluster-image-registry-operator/tree/main)
+- All branches: [https://github.com/KundanDhage/cluster-image-registry-operator/branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>coredns</code> ← coredns/coredns (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/coredns](https://github.com/KundanDhage/coredns)
+- Upstream: [`coredns/coredns`](https://github.com/coredns/coredns)
+- Default: [`master`](https://github.com/KundanDhage/coredns/tree/master)
+- All branches: [https://github.com/KundanDhage/coredns/branches](https://github.com/KundanDhage/coredns/branches)
+
+| Branch | Open |
+| --- | --- |
+| `kundandhage-update-go-toolchain` | [tree](https://github.com/KundanDhage/coredns/tree/kundandhage-update-go-toolchain) · [compare](https://github.com/KundanDhage/coredns/compare/master...kundandhage-update-go-toolchain) |
+
+</details>
+
+<details>
+<summary><code>first-contributions</code> ← firstcontributions/first-contributions (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/first-contributions](https://github.com/KundanDhage/first-contributions)
+- Upstream: [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions)
+- Default: [`main`](https://github.com/KundanDhage/first-contributions/tree/main)
+- All branches: [https://github.com/KundanDhage/first-contributions/branches](https://github.com/KundanDhage/first-contributions/branches)
+
+| Branch | Open |
+| --- | --- |
+| `first_brach_demo` | [tree](https://github.com/KundanDhage/first-contributions/tree/first_brach_demo) · [compare](https://github.com/KundanDhage/first-contributions/compare/main...first_brach_demo) |
+
+</details>
+
+<details>
+<summary><code>flagger</code> ← fluxcd/flagger (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/flagger](https://github.com/KundanDhage/flagger)
+- Upstream: [`fluxcd/flagger`](https://github.com/fluxcd/flagger)
+- Default: [`main`](https://github.com/KundanDhage/flagger/tree/main)
+- All branches: [https://github.com/KundanDhage/flagger/branches](https://github.com/KundanDhage/flagger/branches)
+
+| Branch | Open |
+| --- | --- |
+| `kundandhage-allow-keda-zero-replicas` | [tree](https://github.com/KundanDhage/flagger/tree/kundandhage-allow-keda-zero-replicas) · [compare](https://github.com/KundanDhage/flagger/compare/main...kundandhage-allow-keda-zero-replicas) |
+
+</details>
+
+<details>
+<summary><code>haystack</code> ← deepset-ai/haystack (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/haystack](https://github.com/KundanDhage/haystack)
+- Upstream: [`deepset-ai/haystack`](https://github.com/deepset-ai/haystack)
+- Default: [`main`](https://github.com/KundanDhage/haystack/tree/main)
+- All branches: [https://github.com/KundanDhage/haystack/branches](https://github.com/KundanDhage/haystack/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix/json-converter-encoding` | [tree](https://github.com/KundanDhage/haystack/tree/fix%2Fjson-converter-encoding) · [compare](https://github.com/KundanDhage/haystack/compare/main...fix%2Fjson-converter-encoding) |
+
+</details>
+
+<details>
+<summary><code>helm</code> ← helm/helm (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/helm](https://github.com/KundanDhage/helm)
+- Upstream: [`helm/helm`](https://github.com/helm/helm)
+- Default: [`main`](https://github.com/KundanDhage/helm/tree/main)
+- All branches: [https://github.com/KundanDhage/helm/branches](https://github.com/KundanDhage/helm/branches)
+
+| Branch | Open |
+| --- | --- |
+| `kundandhage-delete-ignore-keep-policy` | [tree](https://github.com/KundanDhage/helm/tree/kundandhage-delete-ignore-keep-policy) · [compare](https://github.com/KundanDhage/helm/compare/main...kundandhage-delete-ignore-keep-policy) |
+
+</details>
+
+<details>
+<summary><code>hive</code> ← openshift/hive (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/hive](https://github.com/KundanDhage/hive)
+- Upstream: [`openshift/hive`](https://github.com/openshift/hive)
+- Default: [`master`](https://github.com/KundanDhage/hive/tree/master)
+- All branches: [https://github.com/KundanDhage/hive/branches](https://github.com/KundanDhage/hive/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>installer</code> ← openshift/installer (3 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/installer](https://github.com/KundanDhage/installer)
+- Upstream: [`openshift/installer`](https://github.com/openshift/installer)
+- Default: [`main`](https://github.com/KundanDhage/installer/tree/main)
+- All branches: [https://github.com/KundanDhage/installer/branches](https://github.com/KundanDhage/installer/branches)
+
+| Branch | Open |
+| --- | --- |
+| `agent-persist-agent-config-file-data` | [tree](https://github.com/KundanDhage/installer/tree/agent-persist-agent-config-file-data) · [compare](https://github.com/KundanDhage/installer/compare/main...agent-persist-agent-config-file-data) |
+| `RFE-9944-scope-icsp-idms-check` | [tree](https://github.com/KundanDhage/installer/tree/RFE-9944-scope-icsp-idms-check) · [compare](https://github.com/KundanDhage/installer/compare/main...RFE-9944-scope-icsp-idms-check) |
+
+</details>
+
+<details>
+<summary><code>kubevirt</code> ← kubevirt/kubevirt (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/kubevirt](https://github.com/KundanDhage/kubevirt)
+- Upstream: [`kubevirt/kubevirt`](https://github.com/kubevirt/kubevirt)
+- Default: [`main`](https://github.com/KundanDhage/kubevirt/tree/main)
+- All branches: [https://github.com/KundanDhage/kubevirt/branches](https://github.com/KundanDhage/kubevirt/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix/virt-launcher-default-seccomp-runtime-default` | [tree](https://github.com/KundanDhage/kubevirt/tree/fix%2Fvirt-launcher-default-seccomp-runtime-default) · [compare](https://github.com/KundanDhage/kubevirt/compare/main...fix%2Fvirt-launcher-default-seccomp-runtime-default) |
+
+</details>
+
+<details>
+<summary><code>lightspeed-agentic-operator</code> ← openshift/lightspeed-agentic-operator (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/lightspeed-agentic-operator](https://github.com/KundanDhage/lightspeed-agentic-operator)
+- Upstream: [`openshift/lightspeed-agentic-operator`](https://github.com/openshift/lightspeed-agentic-operator)
+- Default: [`main`](https://github.com/KundanDhage/lightspeed-agentic-operator/tree/main)
+- All branches: [https://github.com/KundanDhage/lightspeed-agentic-operator/branches](https://github.com/KundanDhage/lightspeed-agentic-operator/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>maglev</code> ← OneBusAway/maglev (56 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/maglev](https://github.com/KundanDhage/maglev)
+- Upstream: [`OneBusAway/maglev`](https://github.com/OneBusAway/maglev)
+- Default: [`main`](https://github.com/KundanDhage/maglev/tree/main)
+- All branches: [https://github.com/KundanDhage/maglev/branches](https://github.com/KundanDhage/maglev/branches)
+
+| Branch | Open |
+| --- | --- |
+| `verify-trips-for-location` | [tree](https://github.com/KundanDhage/maglev/tree/verify-trips-for-location) · [compare](https://github.com/KundanDhage/maglev/compare/main...verify-trips-for-location) |
+| `trips-for-location` | [tree](https://github.com/KundanDhage/maglev/tree/trips-for-location) · [compare](https://github.com/KundanDhage/maglev/compare/main...trips-for-location) |
+| `specs` | [tree](https://github.com/KundanDhage/maglev/tree/specs) · [compare](https://github.com/KundanDhage/maglev/compare/main...specs) |
+| `refactor/typed-trip-details-tests` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-trip-details-tests) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Ftyped-trip-details-tests) |
+| `refactor/typed-shapes-tests` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-shapes-tests) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Ftyped-shapes-tests) |
+| `refactor/typed-id-list-tests` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-id-list-tests) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Ftyped-id-list-tests) |
+| `refactor/typed-entry-response` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-entry-response) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Ftyped-entry-response) |
+| `refactor/typed-arrivals-and-departures-tests` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-arrivals-and-departures-tests) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Ftyped-arrivals-and-departures-tests) |
+| `refactor/trip_status` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Ftrip_status) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Ftrip_status) |
+| `refactor/test-typed-responses-search-endpoints` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Ftest-typed-responses-search-endpoints) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Ftest-typed-responses-search-endpoints) |
+| `refactor/schedule-for-route-tests` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fschedule-for-route-tests) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fschedule-for-route-tests) |
+| `refactor/remove-routes-map` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fremove-routes-map) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fremove-routes-map) |
+| `refactor/remove-gtfs-static-data` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fremove-gtfs-static-data) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fremove-gtfs-static-data) |
+| `refactor/pr-template` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fpr-template) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fpr-template) |
+| `refactor/migrate-get-trips-to-db` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fmigrate-get-trips-to-db) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fmigrate-get-trips-to-db) |
+| `refactor/migrate-get-stops-to-db` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fmigrate-get-stops-to-db) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fmigrate-get-stops-to-db) |
+| `refactor/migrate-get-routes-to-db` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fmigrate-get-routes-to-db) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fmigrate-get-routes-to-db) |
+| `refactor/migrate-get-agencies-to-db` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fmigrate-get-agencies-to-db) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fmigrate-get-agencies-to-db) |
+| `refactor/block-layover-memory-to-db` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fblock-layover-memory-to-db) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fblock-layover-memory-to-db) |
+| `patch-1` | [tree](https://github.com/KundanDhage/maglev/tree/patch-1) · [compare](https://github.com/KundanDhage/maglev/compare/main...patch-1) |
+| … | [see all 56 branches](https://github.com/KundanDhage/maglev/branches) |
+
+</details>
+
+<details>
+<summary><code>oc-mirror</code> ← openshift/oc-mirror (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/oc-mirror](https://github.com/KundanDhage/oc-mirror)
+- Upstream: [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror)
+- Default: [`main`](https://github.com/KundanDhage/oc-mirror/tree/main)
+- All branches: [https://github.com/KundanDhage/oc-mirror/branches](https://github.com/KundanDhage/oc-mirror/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix/ocpbugs-147389-dryrun-conflicting-proceed` | [tree](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) · [compare](https://github.com/KundanDhage/oc-mirror/compare/main...fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
+
+</details>
+
+<details>
+<summary><code>openshift-docs</code> ← openshift/openshift-docs (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/openshift-docs](https://github.com/KundanDhage/openshift-docs)
+- Upstream: [`openshift/openshift-docs`](https://github.com/openshift/openshift-docs)
+- Default: [`main`](https://github.com/KundanDhage/openshift-docs/tree/main)
+- All branches: [https://github.com/KundanDhage/openshift-docs/branches](https://github.com/KundanDhage/openshift-docs/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>pipecd</code> ← pipe-cd/pipecd (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/pipecd](https://github.com/KundanDhage/pipecd)
+- Upstream: [`pipe-cd/pipecd`](https://github.com/pipe-cd/pipecd)
+- Default: [`master`](https://github.com/KundanDhage/pipecd/tree/master)
+- All branches: [https://github.com/KundanDhage/pipecd/branches](https://github.com/KundanDhage/pipecd/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>pydantic-ai</code> ← pydantic/pydantic-ai (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/pydantic-ai](https://github.com/KundanDhage/pydantic-ai)
+- Upstream: [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai)
+- Default: [`main`](https://github.com/KundanDhage/pydantic-ai/tree/main)
+- All branches: [https://github.com/KundanDhage/pydantic-ai/branches](https://github.com/KundanDhage/pydantic-ai/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix/tool-output-limits-attachments` | [tree](https://github.com/KundanDhage/pydantic-ai/tree/fix%2Ftool-output-limits-attachments) · [compare](https://github.com/KundanDhage/pydantic-ai/compare/main...fix%2Ftool-output-limits-attachments) |
+
+</details>
+
+<details>
+<summary><code>smolagents</code> ← huggingface/smolagents (3 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/smolagents](https://github.com/KundanDhage/smolagents)
+- Upstream: [`huggingface/smolagents`](https://github.com/huggingface/smolagents)
+- Default: [`main`](https://github.com/KundanDhage/smolagents/tree/main)
+- All branches: [https://github.com/KundanDhage/smolagents/branches](https://github.com/KundanDhage/smolagents/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix/run-result-token-usage-reset-false` | [tree](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false) · [compare](https://github.com/KundanDhage/smolagents/compare/main...fix%2Frun-result-token-usage-reset-false) |
+| `fix/litellm-retired-default-model` | [tree](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) · [compare](https://github.com/KundanDhage/smolagents/compare/main...fix%2Flitellm-retired-default-model) |
+
+</details>
+
+</details>
+
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 16:24 UTC.</sub>
