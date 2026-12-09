@@ -260,13 +260,14 @@ def build_readme(merged: list[dict], open_prs: list[dict], forks: list[dict]) ->
         "",
         "## My forks",
         "",
+        f"- [Search forks]({search_url})",
+        "",
     ]
 
     if forks:
         lines += [
-            # One line: Search (link) and expand (rest of summary) stay separate actions
             "<details>",
-            f'<summary><a href="{search_url}">Search forks</a> · Click to expand fork list ({len(forks)})</summary>',
+            f"<summary>Click to expand fork list ({len(forks)})</summary>",
             "",
             "| Fork | Upstream | Work branches |",
             "| --- | --- | --- |",
