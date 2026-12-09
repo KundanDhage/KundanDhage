@@ -4,6 +4,8 @@ on:
   schedule:
     # Every 6 hours
     - cron: "0 */6 * * *"
+  push:
+    branches: [main]
   workflow_dispatch:
   repository_dispatch:
     types: [refresh-oss]
@@ -17,6 +19,8 @@ concurrency:
 
 jobs:
   update:
+    # Avoid re-running when the bot itself pushes a README refresh
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -44,5 +48,5 @@ jobs:
             echo "No changes"
             exit 0
           fi
-          git commit -m "chore: refresh OSS contribution dashboard"
+          git commit -m "chore: refresh OSS contribution dashboard [skip ci]"
           git push
