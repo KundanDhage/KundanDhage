@@ -144,6 +144,7 @@ def build_readme(merged: list[dict], open_prs: list[dict]) -> str:
     else:
         lines.append("_No merged upstream PRs found yet._")
 
+    # PR detail lists are collapsed; section headings stay visible
     lines += [
         "",
         "---",
@@ -154,7 +155,8 @@ def build_readme(merged: list[dict], open_prs: list[dict]) -> str:
 
     if open_prs:
         lines += [
-            "Open pull requests currently under review:",
+            "<details>",
+            f"<summary>Click to expand ({len(open_prs)})</summary>",
             "",
             "| PR | Where |",
             "| --- | --- |",
@@ -164,15 +166,20 @@ def build_readme(merged: list[dict], open_prs: list[dict]) -> str:
             title = esc(p.get("title") or f"#{p.get('number')}")
             url = p.get("html_url", "")
             lines.append(f"| [{title}]({url}) | `{full}` |")
+        lines += ["", "</details>", ""]
     else:
         lines.append("_No open upstream PRs right now._")
+        lines.append("")
 
-    # Full merged list — collapsed by default (optional)
-    lines += ["", "---", ""]
+    lines += [
+        "## Merged PRs",
+        "",
+    ]
+
     if merged:
         lines += [
             "<details>",
-            f"<summary><strong>Merged PRs</strong> ({len(merged)}) - click to expand</summary>",
+            f"<summary>Click to expand ({len(merged)})</summary>",
             "",
             "| PR | Project |",
             "| --- | --- |",
@@ -183,6 +190,9 @@ def build_readme(merged: list[dict], open_prs: list[dict]) -> str:
             url = p.get("html_url", "")
             lines.append(f"| [{title}]({url}) | `{full}` |")
         lines += ["", "</details>", ""]
+    else:
+        lines.append("_No merged upstream PRs found yet._")
+        lines.append("")
 
     lines += [
         f"<sub>Counts exclude PRs on personal forks. Last updated: {now}.</sub>",
