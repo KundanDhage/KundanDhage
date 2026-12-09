@@ -111,9 +111,7 @@ def build_readme(merged: list[dict], open_prs: list[dict]) -> str:
     lines = [
         f"# {DISPLAY_NAME}",
         "",
-        "Open source contributions — **OpenShift**, cloud-native, and AI tooling.",
-        "",
-        "> This dashboard updates automatically via GitHub Actions.",
+        "Open source contributions: **OpenShift**, cloud-native, and AI tooling.",
         "",
         "---",
         "",
@@ -174,7 +172,7 @@ def build_readme(merged: list[dict], open_prs: list[dict]) -> str:
     if merged:
         lines += [
             "<details>",
-            f"<summary><strong>Merged PRs</strong> ({len(merged)}) — click to expand</summary>",
+            f"<summary><strong>Merged PRs</strong> ({len(merged)}) - click to expand</summary>",
             "",
             "| PR | Project |",
             "| --- | --- |",
