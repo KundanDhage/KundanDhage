@@ -9,7 +9,10 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs (upstream) | **7** |
-| Open PRs in progress | **9** |
+| Open PRs in progress | **10** |
+| Upstream projects touched | **12** |
+| Forks on my account | **23** |
+
 ---
 
 ## Where I’ve contributed
@@ -29,10 +32,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (9)</summary>
+<summary>Click to expand (10)</summary>
 
 | PR | Where |
 | --- | --- |
+| [feat: add optional progress bar to Pipeline.run()](https://github.com/deepset-ai/haystack/pull/14160) | `deepset-ai/haystack` |
 | [OCPBUGS-58071: Ensure AWSCluster public subnets for machines with publicIP](https://github.com/openshift/cluster-capi-operator/pull/746) | `openshift/cluster-capi-operator` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [Fix RunResult.token_usage over-counting when reset=False](https://github.com/huggingface/smolagents/pull/3333) | `huggingface/smolagents` |
@@ -84,7 +88,7 @@ Merged pull requests landed in these projects:
 | [coredns](https://github.com/KundanDhage/coredns) | [`coredns/coredns`](https://github.com/coredns/coredns) | [`kundandhage-update-go-toolchain`](https://github.com/KundanDhage/coredns/tree/kundandhage-update-go-toolchain) |
 | [first-contributions](https://github.com/KundanDhage/first-contributions) | [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions) | [`first_brach_demo`](https://github.com/KundanDhage/first-contributions/tree/first_brach_demo) |
 | [flagger](https://github.com/KundanDhage/flagger) | [`fluxcd/flagger`](https://github.com/fluxcd/flagger) | [`kundandhage-allow-keda-zero-replicas`](https://github.com/KundanDhage/flagger/tree/kundandhage-allow-keda-zero-replicas) |
-| [haystack](https://github.com/KundanDhage/haystack) | [`deepset-ai/haystack`](https://github.com/deepset-ai/haystack) | [`fix/json-converter-encoding`](https://github.com/KundanDhage/haystack/tree/fix%2Fjson-converter-encoding) |
+| [haystack](https://github.com/KundanDhage/haystack) | [`deepset-ai/haystack`](https://github.com/deepset-ai/haystack) | [`fix/json-converter-encoding`](https://github.com/KundanDhage/haystack/tree/fix%2Fjson-converter-encoding), [`feat/pipeline-run-progress-bar`](https://github.com/KundanDhage/haystack/tree/feat%2Fpipeline-run-progress-bar) |
 | [helm](https://github.com/KundanDhage/helm) | [`helm/helm`](https://github.com/helm/helm) | [`kundandhage-delete-ignore-keep-policy`](https://github.com/KundanDhage/helm/tree/kundandhage-delete-ignore-keep-policy) |
 | [hive](https://github.com/KundanDhage/hive) | [`openshift/hive`](https://github.com/openshift/hive) | [branches](https://github.com/KundanDhage/hive/branches) |
 | [installer](https://github.com/KundanDhage/installer) | [`openshift/installer`](https://github.com/openshift/installer) | [`agent-persist-agent-config-file-data`](https://github.com/KundanDhage/installer/tree/agent-persist-agent-config-file-data), [`RFE-9944-scope-icsp-idms-check`](https://github.com/KundanDhage/installer/tree/RFE-9944-scope-icsp-idms-check) |
@@ -246,7 +250,7 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>haystack</code> ← deepset-ai/haystack (2 branches)</summary>
+<summary><code>haystack</code> ← deepset-ai/haystack (3 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/haystack](https://github.com/KundanDhage/haystack)
 - Upstream: [`deepset-ai/haystack`](https://github.com/deepset-ai/haystack)
@@ -256,6 +260,7 @@ _Only the default branch on this fork._
 | Branch | Open |
 | --- | --- |
 | `fix/json-converter-encoding` | [tree](https://github.com/KundanDhage/haystack/tree/fix%2Fjson-converter-encoding) · [compare](https://github.com/KundanDhage/haystack/compare/main...fix%2Fjson-converter-encoding) |
+| `feat/pipeline-run-progress-bar` | [tree](https://github.com/KundanDhage/haystack/tree/feat%2Fpipeline-run-progress-bar) · [compare](https://github.com/KundanDhage/haystack/compare/main...feat%2Fpipeline-run-progress-bar) |
 
 </details>
 
@@ -429,4 +434,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 16:29 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 16:59 UTC.</sub>
