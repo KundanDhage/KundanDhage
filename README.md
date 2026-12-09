@@ -69,8 +69,10 @@ Merged pull requests landed in these projects:
 
 ## My forks
 
+- [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
+
 <details>
-<summary><a href="https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories">Search forks</a> · Click to expand fork list (23)</summary>
+<summary>Click to expand fork list (23)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -430,4 +432,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 16:27 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 16:29 UTC.</sub>
