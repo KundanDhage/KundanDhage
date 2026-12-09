@@ -172,7 +172,6 @@ def build_readme(merged: list[dict], open_prs: list[dict], forks: list[dict]) ->
     project_rows = sorted(merged_repos.items(), key=lambda x: (-x[1], x[0].lower()))
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
-    forks_url = f"https://github.com/{USERNAME}?tab=repositories&q=&type=fork"
     search_url = (
         "https://github.com/search?"
         + urllib.parse.urlencode(
@@ -261,17 +260,13 @@ def build_readme(merged: list[dict], open_prs: list[dict], forks: list[dict]) ->
         "",
         "## My forks",
         "",
-        "Find and filter forks on GitHub:",
-        "",
-        f"- [Browse forks]({forks_url})",
-        f"- [Search forks]({search_url})",
-        "",
     ]
 
     if forks:
         lines += [
+            # One line: Search (link) and expand (rest of summary) stay separate actions
             "<details>",
-            f"<summary>Click to expand fork list ({len(forks)})</summary>",
+            f'<summary><a href="{search_url}">Search forks</a> · Click to expand fork list ({len(forks)})</summary>',
             "",
             "| Fork | Upstream | Work branches |",
             "| --- | --- | --- |",
