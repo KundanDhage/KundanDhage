@@ -5,7 +5,6 @@ on:
     # Every 6 hours
     - cron: "0 */6 * * *"
   workflow_dispatch:
-  # Refresh soon after you open/close PRs (best-effort; still needs a push here or schedule)
   repository_dispatch:
     types: [refresh-oss]
 
@@ -32,6 +31,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USERNAME: KundanDhage
+          PROFILE_DISPLAY_NAME: Kundan Dhage
           README_PATH: README.md
         run: python3 scripts/generate_readme.py
 
