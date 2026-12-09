@@ -10,9 +10,6 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | --- | ---: |
 | Merged PRs (upstream) | **7** |
 | Open PRs in progress | **9** |
-| Upstream projects touched | **12** |
-| Forks on my account | **23** |
-
 ---
 
 ## Where I’ve contributed
