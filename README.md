@@ -30,7 +30,8 @@ Merged pull requests landed in these projects:
 
 ## PRs in progress
 
-Open pull requests currently under review:
+<details>
+<summary>Click to expand (9)</summary>
 
 | PR | Where |
 | --- | --- |
@@ -44,10 +45,12 @@ Open pull requests currently under review:
 | [build: update Go toolchain to 1.27.0](https://github.com/coredns/coredns/pull/8548) | `coredns/coredns` |
 | [Allow KEDA minReplicas to be zero](https://github.com/fluxcd/flagger/pull/1970) | `fluxcd/flagger` |
 
----
+</details>
+
+## Merged PRs
 
 <details>
-<summary><strong>Merged PRs</strong> (7) - click to expand</summary>
+<summary>Click to expand (7)</summary>
 
 | PR | Project |
 | --- | --- |
@@ -61,4 +64,4 @@ Open pull requests currently under review:
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 05:04 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 05:07 UTC.</sub>
