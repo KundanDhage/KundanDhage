@@ -11,7 +11,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | Merged PRs (upstream) | **7** |
 | Open PRs in progress | **10** |
 | Upstream projects touched | **12** |
-| Forks on my account | **23** |
+| Forks on my account | **24** |
 
 ---
 
@@ -36,8 +36,8 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
-| [feat: add optional progress bar to Pipeline.run()](https://github.com/deepset-ai/haystack/pull/14160) | `deepset-ai/haystack` |
 | [OCPBUGS-58071: Ensure AWSCluster public subnets for machines with publicIP](https://github.com/openshift/cluster-capi-operator/pull/746) | `openshift/cluster-capi-operator` |
+| [feat: add optional progress bar to Pipeline.run()](https://github.com/deepset-ai/haystack/pull/14160) | `deepset-ai/haystack` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [Fix RunResult.token_usage over-counting when reset=False](https://github.com/huggingface/smolagents/pull/3333) | `huggingface/smolagents` |
 | [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
@@ -73,12 +73,13 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (23)</summary>
+<summary>Click to expand fork list (24)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
 | [adk-python](https://github.com/KundanDhage/adk-python) | [`google/adk-python`](https://github.com/google/adk-python) | [`fix/8378-conversation-termination-reason`](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) |
 | [Agent_Guard-SDK](https://github.com/KundanDhage/Agent_Guard-SDK) | [`RugvedBorgaonkar2003/Agent_Guard-SDK`](https://github.com/RugvedBorgaonkar2003/Agent_Guard-SDK) | [branches](https://github.com/KundanDhage/Agent_Guard-SDK/branches) |
+| [anneal](https://github.com/KundanDhage/anneal) | [`google/anneal`](https://github.com/google/anneal) | [branches](https://github.com/KundanDhage/anneal/branches) |
 | [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [branches](https://github.com/KundanDhage/api/branches) |
 | [Bollywood-Data](https://github.com/KundanDhage/Bollywood-Data) | [`BollywoodData/Bollywood-Data`](https://github.com/BollywoodData/Bollywood-Data) | [branches](https://github.com/KundanDhage/Bollywood-Data/branches) |
 | [buildbot](https://github.com/KundanDhage/buildbot) | [`buildbot/buildbot`](https://github.com/buildbot/buildbot) | [`kundandhage-mysql-properties-longtext`](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext), [`kundandhage-git-export-subtree-tests`](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests), [`kundandhage-fix-gitlab-group-pagination`](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination) |
@@ -124,6 +125,18 @@ Merged pull requests landed in these projects:
 - Upstream: [`RugvedBorgaonkar2003/Agent_Guard-SDK`](https://github.com/RugvedBorgaonkar2003/Agent_Guard-SDK)
 - Default: [`main`](https://github.com/KundanDhage/Agent_Guard-SDK/tree/main)
 - All branches: [https://github.com/KundanDhage/Agent_Guard-SDK/branches](https://github.com/KundanDhage/Agent_Guard-SDK/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>anneal</code> ← google/anneal (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/anneal](https://github.com/KundanDhage/anneal)
+- Upstream: [`google/anneal`](https://github.com/google/anneal)
+- Default: [`main`](https://github.com/KundanDhage/anneal/tree/main)
+- All branches: [https://github.com/KundanDhage/anneal/branches](https://github.com/KundanDhage/anneal/branches)
 
 _Only the default branch on this fork._
 
@@ -434,4 +447,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-09 20:21 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-10 13:55 UTC.</sub>
