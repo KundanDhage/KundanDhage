@@ -2,8 +2,8 @@ name: Update OSS dashboard
 
 on:
   schedule:
-    # Every 6 hours
-    - cron: "0 */6 * * *"
+    # Every 30 minutes (public repo → free on standard runners)
+    - cron: "*/30 * * * *"
   push:
     branches: [main]
   workflow_dispatch:
