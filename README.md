@@ -9,7 +9,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs (upstream) | **7** |
-| Open PRs in progress | **10** |
+| Open PRs in progress | **11** |
 | Upstream projects touched | **12** |
 | Forks on my account | **24** |
 
@@ -32,10 +32,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (10)</summary>
+<summary>Click to expand (11)</summary>
 
 | PR | Where |
 | --- | --- |
+| [Add automated duplicate issue detection](https://github.com/OneBusAway/maglev/pull/2384) | `OneBusAway/maglev` |
 | [OCPBUGS-58071: Ensure AWSCluster public subnets for machines with publicIP](https://github.com/openshift/cluster-capi-operator/pull/746) | `openshift/cluster-capi-operator` |
 | [feat: add optional progress bar to Pipeline.run()](https://github.com/deepset-ai/haystack/pull/14160) | `deepset-ai/haystack` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
@@ -345,7 +346,7 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>maglev</code> ← OneBusAway/maglev (56 branches)</summary>
+<summary><code>maglev</code> ← OneBusAway/maglev (57 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/maglev](https://github.com/KundanDhage/maglev)
 - Upstream: [`OneBusAway/maglev`](https://github.com/OneBusAway/maglev)
@@ -374,7 +375,7 @@ _Only the default branch on this fork._
 | `refactor/migrate-get-agencies-to-db` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fmigrate-get-agencies-to-db) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fmigrate-get-agencies-to-db) |
 | `refactor/block-layover-memory-to-db` | [tree](https://github.com/KundanDhage/maglev/tree/refactor%2Fblock-layover-memory-to-db) · [compare](https://github.com/KundanDhage/maglev/compare/main...refactor%2Fblock-layover-memory-to-db) |
 | `patch-1` | [tree](https://github.com/KundanDhage/maglev/tree/patch-1) · [compare](https://github.com/KundanDhage/maglev/compare/main...patch-1) |
-| … | [see all 56 branches](https://github.com/KundanDhage/maglev/branches) |
+| … | [see all 57 branches](https://github.com/KundanDhage/maglev/branches) |
 
 </details>
 
@@ -447,4 +448,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-10 13:55 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-11 06:14 UTC.</sub>
