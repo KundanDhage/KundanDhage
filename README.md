@@ -9,8 +9,8 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs (upstream) | **7** |
-| Open PRs in progress | **11** |
-| Upstream projects touched | **12** |
+| Open PRs in progress | **12** |
+| Upstream projects touched | **13** |
 | Forks on my account | **24** |
 
 ---
@@ -32,11 +32,12 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (11)</summary>
+<summary>Click to expand (12)</summary>
 
 | PR | Where |
 | --- | --- |
 | [Add automated duplicate issue detection](https://github.com/OneBusAway/maglev/pull/2384) | `OneBusAway/maglev` |
+| [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [OCPBUGS-58071: Ensure AWSCluster public subnets for machines with publicIP](https://github.com/openshift/cluster-capi-operator/pull/746) | `openshift/cluster-capi-operator` |
 | [feat: add optional progress bar to Pipeline.run()](https://github.com/deepset-ai/haystack/pull/14160) | `deepset-ai/haystack` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
@@ -81,7 +82,7 @@ Merged pull requests landed in these projects:
 | [adk-python](https://github.com/KundanDhage/adk-python) | [`google/adk-python`](https://github.com/google/adk-python) | [`fix/8378-conversation-termination-reason`](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) |
 | [Agent_Guard-SDK](https://github.com/KundanDhage/Agent_Guard-SDK) | [`RugvedBorgaonkar2003/Agent_Guard-SDK`](https://github.com/RugvedBorgaonkar2003/Agent_Guard-SDK) | [branches](https://github.com/KundanDhage/Agent_Guard-SDK/branches) |
 | [anneal](https://github.com/KundanDhage/anneal) | [`google/anneal`](https://github.com/google/anneal) | [branches](https://github.com/KundanDhage/anneal/branches) |
-| [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [branches](https://github.com/KundanDhage/api/branches) |
+| [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [`RFE-10219-reject-conflicting-storage-backends`](https://github.com/KundanDhage/api/tree/RFE-10219-reject-conflicting-storage-backends) |
 | [Bollywood-Data](https://github.com/KundanDhage/Bollywood-Data) | [`BollywoodData/Bollywood-Data`](https://github.com/BollywoodData/Bollywood-Data) | [branches](https://github.com/KundanDhage/Bollywood-Data/branches) |
 | [buildbot](https://github.com/KundanDhage/buildbot) | [`buildbot/buildbot`](https://github.com/buildbot/buildbot) | [`kundandhage-mysql-properties-longtext`](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext), [`kundandhage-git-export-subtree-tests`](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests), [`kundandhage-fix-gitlab-group-pagination`](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination) |
 | [calico](https://github.com/KundanDhage/calico) | [`projectcalico/calico`](https://github.com/projectcalico/calico) | [branches](https://github.com/KundanDhage/calico/branches) |
@@ -101,7 +102,7 @@ Merged pull requests landed in these projects:
 | [openshift-docs](https://github.com/KundanDhage/openshift-docs) | [`openshift/openshift-docs`](https://github.com/openshift/openshift-docs) | [branches](https://github.com/KundanDhage/openshift-docs/branches) |
 | [pipecd](https://github.com/KundanDhage/pipecd) | [`pipe-cd/pipecd`](https://github.com/pipe-cd/pipecd) | [branches](https://github.com/KundanDhage/pipecd/branches) |
 | [pydantic-ai](https://github.com/KundanDhage/pydantic-ai) | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | [`fix/tool-output-limits-attachments`](https://github.com/KundanDhage/pydantic-ai/tree/fix%2Ftool-output-limits-attachments) |
-| [smolagents](https://github.com/KundanDhage/smolagents) | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | [`fix/run-result-token-usage-reset-false`](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false), [`fix/litellm-retired-default-model`](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) |
+| [smolagents](https://github.com/KundanDhage/smolagents) | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | [`fix/run-result-token-usage-reset-false`](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false), [`fix/planning-missing-token-usage-none`](https://github.com/KundanDhage/smolagents/tree/fix%2Fplanning-missing-token-usage-none), [`fix/litellm-retired-default-model`](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) |
 
 ### Pick a fork (branches)
 
@@ -144,14 +145,16 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>api</code> ← openshift/api (1 branches)</summary>
+<summary><code>api</code> ← openshift/api (2 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/api](https://github.com/KundanDhage/api)
 - Upstream: [`openshift/api`](https://github.com/openshift/api)
 - Default: [`master`](https://github.com/KundanDhage/api/tree/master)
 - All branches: [https://github.com/KundanDhage/api/branches](https://github.com/KundanDhage/api/branches)
 
-_Only the default branch on this fork._
+| Branch | Open |
+| --- | --- |
+| `RFE-10219-reject-conflicting-storage-backends` | [tree](https://github.com/KundanDhage/api/tree/RFE-10219-reject-conflicting-storage-backends) · [compare](https://github.com/KundanDhage/api/compare/master...RFE-10219-reject-conflicting-storage-backends) |
 
 </details>
 
@@ -432,7 +435,7 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>smolagents</code> ← huggingface/smolagents (3 branches)</summary>
+<summary><code>smolagents</code> ← huggingface/smolagents (4 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/smolagents](https://github.com/KundanDhage/smolagents)
 - Upstream: [`huggingface/smolagents`](https://github.com/huggingface/smolagents)
@@ -442,10 +445,11 @@ _Only the default branch on this fork._
 | Branch | Open |
 | --- | --- |
 | `fix/run-result-token-usage-reset-false` | [tree](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false) · [compare](https://github.com/KundanDhage/smolagents/compare/main...fix%2Frun-result-token-usage-reset-false) |
+| `fix/planning-missing-token-usage-none` | [tree](https://github.com/KundanDhage/smolagents/tree/fix%2Fplanning-missing-token-usage-none) · [compare](https://github.com/KundanDhage/smolagents/compare/main...fix%2Fplanning-missing-token-usage-none) |
 | `fix/litellm-retired-default-model` | [tree](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) · [compare](https://github.com/KundanDhage/smolagents/compare/main...fix%2Flitellm-retired-default-model) |
 
 </details>
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-11 06:18 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-11 23:50 UTC.</sub>
