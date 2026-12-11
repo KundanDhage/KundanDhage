@@ -2,8 +2,8 @@ name: Update OSS dashboard
 
 on:
   schedule:
-    # Every 6 hours
-    - cron: "0 */6 * * *"
+    # Hourly (GitHub can delay schedules; hourly keeps the dashboard fresher)
+    - cron: "0 * * * *"
   push:
     branches: [main]
   workflow_dispatch:
