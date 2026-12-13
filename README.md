@@ -9,8 +9,8 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs (upstream) | **7** |
-| Open PRs in progress | **14** |
-| Upstream projects touched | **13** |
+| Open PRs in progress | **15** |
+| Upstream projects touched | **14** |
 | Forks on my account | **26** |
 
 ---
@@ -32,10 +32,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (14)</summary>
+<summary>Click to expand (15)</summary>
 
 | PR | Where |
 | --- | --- |
+| [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
 | [[Bugfix][MLA] Reject speculative decode + DCP without varlen support](https://github.com/vllm-project/vllm/pull/73999) | `vllm-project/vllm` |
 | [[Bugfix][Reasoning] Detect implicit response-channel exits in Kimi K3 find_reasoning_end](https://github.com/vllm-project/vllm/pull/73996) | `vllm-project/vllm` |
 | [[Bugfix][Tool Calling] Allow underscore-prefixed identifiers in Llama 4 pythonic parser](https://github.com/vllm-project/vllm/pull/73988) | `vllm-project/vllm` |
@@ -101,7 +102,7 @@ Merged pull requests landed in these projects:
 | [lightspeed-agentic-operator](https://github.com/KundanDhage/lightspeed-agentic-operator) | [`openshift/lightspeed-agentic-operator`](https://github.com/openshift/lightspeed-agentic-operator) | [branches](https://github.com/KundanDhage/lightspeed-agentic-operator/branches) |
 | [maglev](https://github.com/KundanDhage/maglev) | [`OneBusAway/maglev`](https://github.com/OneBusAway/maglev) | [`verify-trips-for-location`](https://github.com/KundanDhage/maglev/tree/verify-trips-for-location), [`trips-for-location`](https://github.com/KundanDhage/maglev/tree/trips-for-location), [`specs`](https://github.com/KundanDhage/maglev/tree/specs), [`refactor/typed-trip-details-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-trip-details-tests), [`refactor/typed-shapes-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-shapes-tests), [`refactor/typed-id-list-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-id-list-tests), [`refactor/typed-entry-response`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-entry-response), [`refactor/typed-arrivals-and-departures-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-arrivals-and-departures-tests), [+21 more](https://github.com/KundanDhage/maglev/branches) |
 | [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
-| [ollama](https://github.com/KundanDhage/ollama) | [`ollama/ollama`](https://github.com/ollama/ollama) | [branches](https://github.com/KundanDhage/ollama/branches) |
+| [ollama](https://github.com/KundanDhage/ollama) | [`ollama/ollama`](https://github.com/ollama/ollama) | [`fix/mlx-qwen4-concurrent-garbled-context`](https://github.com/KundanDhage/ollama/tree/fix%2Fmlx-qwen4-concurrent-garbled-context) |
 | [openshift-docs](https://github.com/KundanDhage/openshift-docs) | [`openshift/openshift-docs`](https://github.com/openshift/openshift-docs) | [branches](https://github.com/KundanDhage/openshift-docs/branches) |
 | [pipecd](https://github.com/KundanDhage/pipecd) | [`pipe-cd/pipecd`](https://github.com/pipe-cd/pipecd) | [branches](https://github.com/KundanDhage/pipecd/branches) |
 | [pydantic-ai](https://github.com/KundanDhage/pydantic-ai) | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | [`fix/tool-output-limits-attachments`](https://github.com/KundanDhage/pydantic-ai/tree/fix%2Ftool-output-limits-attachments) |
@@ -401,14 +402,16 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>ollama</code> ← ollama/ollama (1 branches)</summary>
+<summary><code>ollama</code> ← ollama/ollama (2 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/ollama](https://github.com/KundanDhage/ollama)
 - Upstream: [`ollama/ollama`](https://github.com/ollama/ollama)
 - Default: [`main`](https://github.com/KundanDhage/ollama/tree/main)
 - All branches: [https://github.com/KundanDhage/ollama/branches](https://github.com/KundanDhage/ollama/branches)
 
-_Only the default branch on this fork._
+| Branch | Open |
+| --- | --- |
+| `fix/mlx-qwen4-concurrent-garbled-context` | [tree](https://github.com/KundanDhage/ollama/tree/fix%2Fmlx-qwen4-concurrent-garbled-context) · [compare](https://github.com/KundanDhage/ollama/compare/main...fix%2Fmlx-qwen4-concurrent-garbled-context) |
 
 </details>
 
@@ -484,4 +487,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-13 09:29 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-13 17:40 UTC.</sub>
