@@ -9,9 +9,9 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs (upstream) | **7** |
-| Open PRs in progress | **11** |
-| Upstream projects touched | **12** |
-| Forks on my account | **24** |
+| Open PRs in progress | **14** |
+| Upstream projects touched | **13** |
+| Forks on my account | **26** |
 
 ---
 
@@ -32,10 +32,13 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (11)</summary>
+<summary>Click to expand (14)</summary>
 
 | PR | Where |
 | --- | --- |
+| [[Bugfix][MLA] Reject speculative decode + DCP without varlen support](https://github.com/vllm-project/vllm/pull/73999) | `vllm-project/vllm` |
+| [[Bugfix][Reasoning] Detect implicit response-channel exits in Kimi K3 find_reasoning_end](https://github.com/vllm-project/vllm/pull/73996) | `vllm-project/vllm` |
+| [[Bugfix][Tool Calling] Allow underscore-prefixed identifiers in Llama 4 pythonic parser](https://github.com/vllm-project/vllm/pull/73988) | `vllm-project/vllm` |
 | [feat: add optional progress bar to Pipeline.run()](https://github.com/deepset-ai/haystack/pull/14160) | `deepset-ai/haystack` |
 | [Update LiteLLMModel default to Claude Sonnet 5.5](https://github.com/huggingface/smolagents/pull/3334) | `huggingface/smolagents` |
 | [db: increase MySQL property value columns to LONGTEXT](https://github.com/buildbot/buildbot/pull/9332) | `buildbot/buildbot` |
@@ -74,7 +77,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (24)</summary>
+<summary>Click to expand fork list (26)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -98,10 +101,12 @@ Merged pull requests landed in these projects:
 | [lightspeed-agentic-operator](https://github.com/KundanDhage/lightspeed-agentic-operator) | [`openshift/lightspeed-agentic-operator`](https://github.com/openshift/lightspeed-agentic-operator) | [branches](https://github.com/KundanDhage/lightspeed-agentic-operator/branches) |
 | [maglev](https://github.com/KundanDhage/maglev) | [`OneBusAway/maglev`](https://github.com/OneBusAway/maglev) | [`verify-trips-for-location`](https://github.com/KundanDhage/maglev/tree/verify-trips-for-location), [`trips-for-location`](https://github.com/KundanDhage/maglev/tree/trips-for-location), [`specs`](https://github.com/KundanDhage/maglev/tree/specs), [`refactor/typed-trip-details-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-trip-details-tests), [`refactor/typed-shapes-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-shapes-tests), [`refactor/typed-id-list-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-id-list-tests), [`refactor/typed-entry-response`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-entry-response), [`refactor/typed-arrivals-and-departures-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-arrivals-and-departures-tests), [+21 more](https://github.com/KundanDhage/maglev/branches) |
 | [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
+| [ollama](https://github.com/KundanDhage/ollama) | [`ollama/ollama`](https://github.com/ollama/ollama) | [branches](https://github.com/KundanDhage/ollama/branches) |
 | [openshift-docs](https://github.com/KundanDhage/openshift-docs) | [`openshift/openshift-docs`](https://github.com/openshift/openshift-docs) | [branches](https://github.com/KundanDhage/openshift-docs/branches) |
 | [pipecd](https://github.com/KundanDhage/pipecd) | [`pipe-cd/pipecd`](https://github.com/pipe-cd/pipecd) | [branches](https://github.com/KundanDhage/pipecd/branches) |
 | [pydantic-ai](https://github.com/KundanDhage/pydantic-ai) | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | [`fix/tool-output-limits-attachments`](https://github.com/KundanDhage/pydantic-ai/tree/fix%2Ftool-output-limits-attachments) |
 | [smolagents](https://github.com/KundanDhage/smolagents) | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | [`fix/run-result-token-usage-reset-false`](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false), [`fix/planning-missing-token-usage-none`](https://github.com/KundanDhage/smolagents/tree/fix%2Fplanning-missing-token-usage-none), [`fix/litellm-retired-default-model`](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) |
+| [vllm](https://github.com/KundanDhage/vllm) | [`vllm-project/vllm`](https://github.com/vllm-project/vllm) | [`fix/reject-spec-decode-dcp-without-varlen`](https://github.com/KundanDhage/vllm/tree/fix%2Freject-spec-decode-dcp-without-varlen), [`fix/llama4-pythonic-underscore-identifiers`](https://github.com/KundanDhage/vllm/tree/fix%2Fllama4-pythonic-underscore-identifiers), [`fix/kimi-k3-find-reasoning-end-implicit-exit`](https://github.com/KundanDhage/vllm/tree/fix%2Fkimi-k3-find-reasoning-end-implicit-exit) |
 
 ### Pick a fork (branches)
 
@@ -396,6 +401,18 @@ _Only the default branch on this fork._
 </details>
 
 <details>
+<summary><code>ollama</code> ← ollama/ollama (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/ollama](https://github.com/KundanDhage/ollama)
+- Upstream: [`ollama/ollama`](https://github.com/ollama/ollama)
+- Default: [`main`](https://github.com/KundanDhage/ollama/tree/main)
+- All branches: [https://github.com/KundanDhage/ollama/branches](https://github.com/KundanDhage/ollama/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
 <summary><code>openshift-docs</code> ← openshift/openshift-docs (1 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/openshift-docs](https://github.com/KundanDhage/openshift-docs)
@@ -449,6 +466,22 @@ _Only the default branch on this fork._
 
 </details>
 
+<details>
+<summary><code>vllm</code> ← vllm-project/vllm (4 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/vllm](https://github.com/KundanDhage/vllm)
+- Upstream: [`vllm-project/vllm`](https://github.com/vllm-project/vllm)
+- Default: [`main`](https://github.com/KundanDhage/vllm/tree/main)
+- All branches: [https://github.com/KundanDhage/vllm/branches](https://github.com/KundanDhage/vllm/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix/reject-spec-decode-dcp-without-varlen` | [tree](https://github.com/KundanDhage/vllm/tree/fix%2Freject-spec-decode-dcp-without-varlen) · [compare](https://github.com/KundanDhage/vllm/compare/main...fix%2Freject-spec-decode-dcp-without-varlen) |
+| `fix/llama4-pythonic-underscore-identifiers` | [tree](https://github.com/KundanDhage/vllm/tree/fix%2Fllama4-pythonic-underscore-identifiers) · [compare](https://github.com/KundanDhage/vllm/compare/main...fix%2Fllama4-pythonic-underscore-identifiers) |
+| `fix/kimi-k3-find-reasoning-end-implicit-exit` | [tree](https://github.com/KundanDhage/vllm/tree/fix%2Fkimi-k3-find-reasoning-end-implicit-exit) · [compare](https://github.com/KundanDhage/vllm/compare/main...fix%2Fkimi-k3-find-reasoning-end-implicit-exit) |
+
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-13 05:35 UTC.</sub>
+</details>
+
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-13 09:29 UTC.</sub>
