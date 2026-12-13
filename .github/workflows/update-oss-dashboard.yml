@@ -2,8 +2,8 @@ name: Update OSS dashboard
 
 on:
   schedule:
-    # Every 30 minutes (public repo → free on standard runners)
-    - cron: "*/30 * * * *"
+    # Every 30 minutes, offset from :00/:30 to reduce GitHub schedule delays
+    - cron: "5,35 * * * *"
   push:
     branches: [main]
   workflow_dispatch:
@@ -19,8 +19,8 @@ concurrency:
 
 jobs:
   update:
-    # Avoid re-running when the bot itself pushes a README refresh
-    if: github.actor != 'github-actions[bot]'
+    # Only skip the bot's own push of the refreshed README (not schedule/manual)
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
