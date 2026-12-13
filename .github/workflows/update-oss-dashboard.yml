@@ -2,26 +2,32 @@ name: Update OSS dashboard
 
 on:
   schedule:
-    # Every 30 minutes, offset from :00/:30 to reduce GitHub schedule delays
-    - cron: "5,35 * * * *"
+    # Restarts the refresh chain if it ever stops
+    - cron: "0 */6 * * *"
   push:
     branches: [main]
+    paths-ignore:
+      - README.md
   workflow_dispatch:
   repository_dispatch:
     types: [refresh-oss]
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: update-oss-dashboard
   cancel-in-progress: true
 
+env:
+  REFRESH_INTERVAL_SECONDS: "1800"
+
 jobs:
   update:
-    # Only skip the bot's own push of the refreshed README (not schedule/manual)
     if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -50,3 +56,11 @@ jobs:
           fi
           git commit -m "chore: refresh OSS contribution dashboard [skip ci]"
           git push
+
+      - name: Queue next refresh in 30 minutes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "Sleeping ${REFRESH_INTERVAL_SECONDS}s before next run..."
+          sleep "${REFRESH_INTERVAL_SECONDS}"
+          gh workflow run update-oss-dashboard.yml --repo "${GITHUB_REPOSITORY}" --ref main
