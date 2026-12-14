@@ -11,7 +11,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | Merged PRs (upstream) | **7** |
 | Open PRs in progress | **15** |
 | Upstream projects touched | **14** |
-| Forks on my account | **26** |
+| Forks on my account | **25** |
 
 ---
 
@@ -78,12 +78,11 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (26)</summary>
+<summary>Click to expand fork list (25)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
 | [adk-python](https://github.com/KundanDhage/adk-python) | [`google/adk-python`](https://github.com/google/adk-python) | [`fix/8378-conversation-termination-reason`](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) |
-| [Agent_Guard-SDK](https://github.com/KundanDhage/Agent_Guard-SDK) | [`RugvedBorgaonkar2003/Agent_Guard-SDK`](https://github.com/RugvedBorgaonkar2003/Agent_Guard-SDK) | [branches](https://github.com/KundanDhage/Agent_Guard-SDK/branches) |
 | [anneal](https://github.com/KundanDhage/anneal) | [`google/anneal`](https://github.com/google/anneal) | [branches](https://github.com/KundanDhage/anneal/branches) |
 | [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [`RFE-10219-reject-conflicting-storage-backends`](https://github.com/KundanDhage/api/tree/RFE-10219-reject-conflicting-storage-backends) |
 | [Bollywood-Data](https://github.com/KundanDhage/Bollywood-Data) | [`BollywoodData/Bollywood-Data`](https://github.com/BollywoodData/Bollywood-Data) | [branches](https://github.com/KundanDhage/Bollywood-Data/branches) |
@@ -122,18 +121,6 @@ Merged pull requests landed in these projects:
 | Branch | Open |
 | --- | --- |
 | `fix/8378-conversation-termination-reason` | [tree](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) · [compare](https://github.com/KundanDhage/adk-python/compare/main...fix%2F8378-conversation-termination-reason) |
-
-</details>
-
-<details>
-<summary><code>Agent_Guard-SDK</code> ← RugvedBorgaonkar2003/Agent_Guard-SDK (1 branches)</summary>
-
-- Repo: [https://github.com/KundanDhage/Agent_Guard-SDK](https://github.com/KundanDhage/Agent_Guard-SDK)
-- Upstream: [`RugvedBorgaonkar2003/Agent_Guard-SDK`](https://github.com/RugvedBorgaonkar2003/Agent_Guard-SDK)
-- Default: [`main`](https://github.com/KundanDhage/Agent_Guard-SDK/tree/main)
-- All branches: [https://github.com/KundanDhage/Agent_Guard-SDK/branches](https://github.com/KundanDhage/Agent_Guard-SDK/branches)
-
-_Only the default branch on this fork._
 
 </details>
 
@@ -487,4 +474,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-14 02:45 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-14 03:16 UTC.</sub>
