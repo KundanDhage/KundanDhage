@@ -36,6 +36,7 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
+| [OCPBUGS-58071: Ensure AWSCluster public subnets for machines with publicIP](https://github.com/openshift/cluster-capi-operator/pull/746) | `openshift/cluster-capi-operator` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
 | [[Bugfix][MLA] Reject speculative decode + DCP without varlen support](https://github.com/vllm-project/vllm/pull/73999) | `vllm-project/vllm` |
@@ -47,7 +48,6 @@ Merged pull requests landed in these projects:
 | [feat: allow deleting kept resources on uninstall](https://github.com/helm/helm/pull/32802) | `helm/helm` |
 | [Allow KEDA minReplicas to be zero](https://github.com/fluxcd/flagger/pull/1970) | `fluxcd/flagger` |
 | [Add automated duplicate issue detection](https://github.com/OneBusAway/maglev/pull/2384) | `OneBusAway/maglev` |
-| [OCPBUGS-58071: Ensure AWSCluster public subnets for machines with publicIP](https://github.com/openshift/cluster-capi-operator/pull/746) | `openshift/cluster-capi-operator` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [Fix RunResult.token_usage over-counting when reset=False](https://github.com/huggingface/smolagents/pull/3333) | `huggingface/smolagents` |
 | [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
@@ -474,4 +474,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-14 05:47 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-14 06:17 UTC.</sub>
