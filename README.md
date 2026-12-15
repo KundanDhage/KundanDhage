@@ -9,7 +9,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs (upstream) | **7** |
-| Open PRs in progress | **15** |
+| Open PRs in progress | **14** |
 | Upstream projects touched | **14** |
 | Forks on my account | **25** |
 
@@ -32,11 +32,10 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (15)</summary>
+<summary>Click to expand (14)</summary>
 
 | PR | Where |
 | --- | --- |
-| [Add automated duplicate issue detection](https://github.com/OneBusAway/maglev/pull/2384) | `OneBusAway/maglev` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [OCPBUGS-58071: Ensure AWSCluster public subnets for machines with publicIP](https://github.com/openshift/cluster-capi-operator/pull/746) | `openshift/cluster-capi-operator` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
@@ -474,4 +473,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-14 23:30 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-15 00:01 UTC.</sub>
