@@ -36,8 +36,8 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
-| [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [db: increase MySQL property value columns to LONGTEXT](https://github.com/buildbot/buildbot/pull/9332) | `buildbot/buildbot` |
+| [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
 | [[Bugfix][Reasoning] Detect implicit response-channel exits in Kimi K3 find_reasoning_end](https://github.com/vllm-project/vllm/pull/73996) | `vllm-project/vllm` |
 | [[Bugfix][MLA] Reject speculative decode + DCP without varlen support](https://github.com/vllm-project/vllm/pull/73999) | `vllm-project/vllm` |
@@ -473,4 +473,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 16:05 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 16:36 UTC.</sub>
