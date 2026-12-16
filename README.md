@@ -36,6 +36,7 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
+| [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [fix(security): address independent review findings from #996](https://github.com/google/agentmesh/pull/1094) | `google/agentmesh` |
 | [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
@@ -48,7 +49,6 @@ Merged pull requests landed in these projects:
 | [Update LiteLLMModel default to Claude Sonnet 5.5](https://github.com/huggingface/smolagents/pull/3334) | `huggingface/smolagents` |
 | [feat: allow deleting kept resources on uninstall](https://github.com/helm/helm/pull/32802) | `helm/helm` |
 | [Allow KEDA minReplicas to be zero](https://github.com/fluxcd/flagger/pull/1970) | `fluxcd/flagger` |
-| [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [Fix RunResult.token_usage over-counting when reset=False](https://github.com/huggingface/smolagents/pull/3333) | `huggingface/smolagents` |
 
 </details>
@@ -489,4 +489,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 18:38 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 19:09 UTC.</sub>
