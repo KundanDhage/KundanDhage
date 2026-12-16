@@ -36,6 +36,7 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
+| [db: increase MySQL property value columns to LONGTEXT](https://github.com/buildbot/buildbot/pull/9332) | `buildbot/buildbot` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
 | [[Bugfix][Reasoning] Detect implicit response-channel exits in Kimi K3 find_reasoning_end](https://github.com/vllm-project/vllm/pull/73996) | `vllm-project/vllm` |
 | [[Bugfix][MLA] Reject speculative decode + DCP without varlen support](https://github.com/vllm-project/vllm/pull/73999) | `vllm-project/vllm` |
@@ -44,7 +45,6 @@ Merged pull requests landed in these projects:
 | [[Bugfix][Tool Calling] Allow underscore-prefixed identifiers in Llama 4 pythonic parser](https://github.com/vllm-project/vllm/pull/73988) | `vllm-project/vllm` |
 | [feat: add optional progress bar to Pipeline.run()](https://github.com/deepset-ai/haystack/pull/14160) | `deepset-ai/haystack` |
 | [Update LiteLLMModel default to Claude Sonnet 5.5](https://github.com/huggingface/smolagents/pull/3334) | `huggingface/smolagents` |
-| [db: increase MySQL property value columns to LONGTEXT](https://github.com/buildbot/buildbot/pull/9332) | `buildbot/buildbot` |
 | [feat: allow deleting kept resources on uninstall](https://github.com/helm/helm/pull/32802) | `helm/helm` |
 | [Allow KEDA minReplicas to be zero](https://github.com/fluxcd/flagger/pull/1970) | `fluxcd/flagger` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
@@ -473,4 +473,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 13:04 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 13:34 UTC.</sub>
