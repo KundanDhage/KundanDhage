@@ -8,8 +8,8 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 
 | | Count |
 | --- | ---: |
-| Merged PRs (upstream) | **7** |
-| Open PRs in progress | **15** |
+| Merged PRs (upstream) | **8** |
+| Open PRs in progress | **14** |
 | Upstream projects touched | **15** |
 | Forks on my account | **26** |
 
@@ -21,7 +21,7 @@ Merged pull requests landed in these projects:
 
 | Project | Org | Merged PRs |
 | --- | --- | ---: |
-| [buildbot](https://github.com/buildbot/buildbot) | Buildbot | 2 |
+| [buildbot](https://github.com/buildbot/buildbot) | Buildbot | 3 |
 | [installer](https://github.com/openshift/installer) | OpenShift | 2 |
 | [haystack](https://github.com/deepset-ai/haystack) | deepset-ai | 1 |
 | [first-contributions](https://github.com/firstcontributions/first-contributions) | firstcontributions | 1 |
@@ -32,12 +32,12 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (15)</summary>
+<summary>Click to expand (14)</summary>
 
 | PR | Where |
 | --- | --- |
 | [fix(security): address independent review findings from #996](https://github.com/google/agentmesh/pull/1094) | `google/agentmesh` |
-| [db: increase MySQL property value columns to LONGTEXT](https://github.com/buildbot/buildbot/pull/9332) | `buildbot/buildbot` |
+| [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
 | [[Bugfix][Reasoning] Detect implicit response-channel exits in Kimi K3 find_reasoning_end](https://github.com/vllm-project/vllm/pull/73996) | `vllm-project/vllm` |
@@ -50,17 +50,17 @@ Merged pull requests landed in these projects:
 | [Allow KEDA minReplicas to be zero](https://github.com/fluxcd/flagger/pull/1970) | `fluxcd/flagger` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [Fix RunResult.token_usage over-counting when reset=False](https://github.com/huggingface/smolagents/pull/3333) | `huggingface/smolagents` |
-| [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
 
 </details>
 
 ## Merged PRs
 
 <details>
-<summary>Click to expand (7)</summary>
+<summary>Click to expand (8)</summary>
 
 | PR | Project |
 | --- | --- |
+| [db: increase MySQL property value columns to LONGTEXT](https://github.com/buildbot/buildbot/pull/9332) | `buildbot/buildbot` |
 | [fix: honor encoding on JSONConverter sources](https://github.com/deepset-ai/haystack/pull/13973) | `deepset-ai/haystack` |
 | [Document API key enforcement for CDN deployments](https://github.com/OneBusAway/maglev/pull/1633) | `OneBusAway/maglev` |
 | [OCPBUGS-43976: agent: preserve agent-config contents during persistence](https://github.com/openshift/installer/pull/11097) | `openshift/installer` |
@@ -489,4 +489,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 17:07 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 17:37 UTC.</sub>
