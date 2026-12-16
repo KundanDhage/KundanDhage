@@ -9,9 +9,9 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs (upstream) | **7** |
-| Open PRs in progress | **14** |
-| Upstream projects touched | **14** |
-| Forks on my account | **25** |
+| Open PRs in progress | **15** |
+| Upstream projects touched | **15** |
+| Forks on my account | **26** |
 
 ---
 
@@ -32,10 +32,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (14)</summary>
+<summary>Click to expand (15)</summary>
 
 | PR | Where |
 | --- | --- |
+| [fix(security): address independent review findings from #996](https://github.com/google/agentmesh/pull/1094) | `google/agentmesh` |
 | [db: increase MySQL property value columns to LONGTEXT](https://github.com/buildbot/buildbot/pull/9332) | `buildbot/buildbot` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
@@ -77,11 +78,12 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (25)</summary>
+<summary>Click to expand fork list (26)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
 | [adk-python](https://github.com/KundanDhage/adk-python) | [`google/adk-python`](https://github.com/google/adk-python) | [`fix/8378-conversation-termination-reason`](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) |
+| [agentmesh](https://github.com/KundanDhage/agentmesh) | [`google/agentmesh`](https://github.com/google/agentmesh) | [`fix/issue-996-security-review`](https://github.com/KundanDhage/agentmesh/tree/fix%2Fissue-996-security-review) |
 | [anneal](https://github.com/KundanDhage/anneal) | [`google/anneal`](https://github.com/google/anneal) | [branches](https://github.com/KundanDhage/anneal/branches) |
 | [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [`RFE-10219-reject-conflicting-storage-backends`](https://github.com/KundanDhage/api/tree/RFE-10219-reject-conflicting-storage-backends) |
 | [Bollywood-Data](https://github.com/KundanDhage/Bollywood-Data) | [`BollywoodData/Bollywood-Data`](https://github.com/BollywoodData/Bollywood-Data) | [branches](https://github.com/KundanDhage/Bollywood-Data/branches) |
@@ -120,6 +122,20 @@ Merged pull requests landed in these projects:
 | Branch | Open |
 | --- | --- |
 | `fix/8378-conversation-termination-reason` | [tree](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) · [compare](https://github.com/KundanDhage/adk-python/compare/main...fix%2F8378-conversation-termination-reason) |
+
+</details>
+
+<details>
+<summary><code>agentmesh</code> ← google/agentmesh (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/agentmesh](https://github.com/KundanDhage/agentmesh)
+- Upstream: [`google/agentmesh`](https://github.com/google/agentmesh)
+- Default: [`main`](https://github.com/KundanDhage/agentmesh/tree/main)
+- All branches: [https://github.com/KundanDhage/agentmesh/branches](https://github.com/KundanDhage/agentmesh/branches)
+
+| Branch | Open |
+| --- | --- |
+| `fix/issue-996-security-review` | [tree](https://github.com/KundanDhage/agentmesh/tree/fix%2Fissue-996-security-review) · [compare](https://github.com/KundanDhage/agentmesh/compare/main...fix%2Fissue-996-security-review) |
 
 </details>
 
@@ -473,4 +489,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 16:37 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 17:07 UTC.</sub>
