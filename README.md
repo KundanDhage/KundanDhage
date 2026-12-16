@@ -36,8 +36,8 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
-| [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [fix(security): address independent review findings from #996](https://github.com/google/agentmesh/pull/1094) | `google/agentmesh` |
+| [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
@@ -489,4 +489,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 20:39 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-16 21:10 UTC.</sub>
