@@ -11,7 +11,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | Merged PRs (upstream) | **8** |
 | Open PRs in progress | **14** |
 | Upstream projects touched | **15** |
-| Forks on my account | **26** |
+| Forks on my account | **27** |
 
 ---
 
@@ -78,7 +78,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (26)</summary>
+<summary>Click to expand fork list (27)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -91,6 +91,7 @@ Merged pull requests landed in these projects:
 | [calico](https://github.com/KundanDhage/calico) | [`projectcalico/calico`](https://github.com/projectcalico/calico) | [branches](https://github.com/KundanDhage/calico/branches) |
 | [cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator) | [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator) | [`fix-awscluster-public-subnets`](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) |
 | [cluster-image-registry-operator](https://github.com/KundanDhage/cluster-image-registry-operator) | [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator) | [branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches) |
+| [container-libs](https://github.com/KundanDhage/container-libs) | [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs) | [branches](https://github.com/KundanDhage/container-libs/branches) |
 | [coredns](https://github.com/KundanDhage/coredns) | [`coredns/coredns`](https://github.com/coredns/coredns) | [`kundandhage-update-go-toolchain`](https://github.com/KundanDhage/coredns/tree/kundandhage-update-go-toolchain) |
 | [first-contributions](https://github.com/KundanDhage/first-contributions) | [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions) | [`first_brach_demo`](https://github.com/KundanDhage/first-contributions/tree/first_brach_demo) |
 | [flagger](https://github.com/KundanDhage/flagger) | [`fluxcd/flagger`](https://github.com/fluxcd/flagger) | [`kundandhage-allow-keda-zero-replicas`](https://github.com/KundanDhage/flagger/tree/kundandhage-allow-keda-zero-replicas) |
@@ -226,6 +227,18 @@ _Only the default branch on this fork._
 - Upstream: [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator)
 - Default: [`main`](https://github.com/KundanDhage/cluster-image-registry-operator/tree/main)
 - All branches: [https://github.com/KundanDhage/cluster-image-registry-operator/branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>container-libs</code> ← podman-container-tools/container-libs (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/container-libs](https://github.com/KundanDhage/container-libs)
+- Upstream: [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs)
+- Default: [`main`](https://github.com/KundanDhage/container-libs/tree/main)
+- All branches: [https://github.com/KundanDhage/container-libs/branches](https://github.com/KundanDhage/container-libs/branches)
 
 _Only the default branch on this fork._
 
@@ -489,4 +502,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-17 03:45 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-17 04:15 UTC.</sub>
