@@ -8,7 +8,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 
 | | Count |
 | --- | ---: |
-| Merged PRs (upstream) | **8** |
+| Merged PRs | **8** |
 | Open PRs in progress | **15** |
 | Upstream projects touched | **16** |
 | Forks on my account | **27** |
@@ -505,4 +505,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-17 06:51 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-17 07:09 UTC.</sub>
