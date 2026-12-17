@@ -190,7 +190,7 @@ def build_readme(merged: list[dict], open_prs: list[dict], forks: list[dict]) ->
         "",
         "| | Count |",
         "| --- | ---: |",
-        f"| Merged PRs (upstream) | **{len(merged)}** |",
+        f"| Merged PRs | **{len(merged)}** |",
         f"| Open PRs in progress | **{len(open_prs)}** |",
         f"| Upstream projects touched | **{len(touched)}** |",
         f"| Forks on my account | **{len(forks)}** |",
