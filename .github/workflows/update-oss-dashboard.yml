@@ -31,6 +31,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -55,6 +57,8 @@ jobs:
             exit 0
           fi
           git commit -m "chore: refresh OSS contribution dashboard [skip ci]"
+          # Avoid race with concurrent pushes to main
+          git pull --rebase origin main
           git push
 
       - name: Queue next refresh in 30 minutes
