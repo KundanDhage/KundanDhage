@@ -36,11 +36,11 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
+| [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [image: continue credential lookup after per-UID auth.json permission denied](https://github.com/podman-container-tools/container-libs/pull/1461) | `podman-container-tools/container-libs` |
 | [fix(security): address independent review findings from #996](https://github.com/google/agentmesh/pull/1094) | `google/agentmesh` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
-| [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
 | [[Bugfix][Reasoning] Detect implicit response-channel exits in Kimi K3 find_reasoning_end](https://github.com/vllm-project/vllm/pull/73996) | `vllm-project/vllm` |
 | [[Bugfix][MLA] Reject speculative decode + DCP without varlen support](https://github.com/vllm-project/vllm/pull/73999) | `vllm-project/vllm` |
@@ -505,4 +505,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-18 05:41 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-18 06:12 UTC.</sub>
