@@ -9,9 +9,9 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **8** |
-| Open PRs in progress | **15** |
-| Upstream projects touched | **16** |
-| Forks on my account | **27** |
+| Open PRs in progress | **16** |
+| Upstream projects touched | **17** |
+| Forks on my account | **28** |
 
 ---
 
@@ -32,10 +32,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (15)</summary>
+<summary>Click to expand (16)</summary>
 
 | PR | Where |
 | --- | --- |
+| [OCPBUGS-150878: stop referencing FeatureGateNewOLM in feature gate mapper](https://github.com/openshift/cluster-olm-operator/pull/287) | `openshift/cluster-olm-operator` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [image: continue credential lookup after per-UID auth.json permission denied](https://github.com/podman-container-tools/container-libs/pull/1461) | `podman-container-tools/container-libs` |
 | [fix(security): address independent review findings from #996](https://github.com/google/agentmesh/pull/1094) | `google/agentmesh` |
@@ -79,7 +80,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (27)</summary>
+<summary>Click to expand fork list (28)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -92,6 +93,7 @@ Merged pull requests landed in these projects:
 | [calico](https://github.com/KundanDhage/calico) | [`projectcalico/calico`](https://github.com/projectcalico/calico) | [branches](https://github.com/KundanDhage/calico/branches) |
 | [cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator) | [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator) | [`fix-awscluster-public-subnets`](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) |
 | [cluster-image-registry-operator](https://github.com/KundanDhage/cluster-image-registry-operator) | [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator) | [branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches) |
+| [cluster-olm-operator](https://github.com/KundanDhage/cluster-olm-operator) | [`openshift/cluster-olm-operator`](https://github.com/openshift/cluster-olm-operator) | [`OCPBUGS-150878-stop-FeatureGateNewOLM`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150878-stop-FeatureGateNewOLM) |
 | [container-libs](https://github.com/KundanDhage/container-libs) | [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs) | [`fix/linux-per-uid-auth-permission-continue`](https://github.com/KundanDhage/container-libs/tree/fix%2Flinux-per-uid-auth-permission-continue) |
 | [coredns](https://github.com/KundanDhage/coredns) | [`coredns/coredns`](https://github.com/coredns/coredns) | [`kundandhage-update-go-toolchain`](https://github.com/KundanDhage/coredns/tree/kundandhage-update-go-toolchain) |
 | [first-contributions](https://github.com/KundanDhage/first-contributions) | [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions) | [`first_brach_demo`](https://github.com/KundanDhage/first-contributions/tree/first_brach_demo) |
@@ -230,6 +232,20 @@ _Only the default branch on this fork._
 - All branches: [https://github.com/KundanDhage/cluster-image-registry-operator/branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches)
 
 _Only the default branch on this fork._
+
+</details>
+
+<details>
+<summary><code>cluster-olm-operator</code> ← openshift/cluster-olm-operator (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/cluster-olm-operator](https://github.com/KundanDhage/cluster-olm-operator)
+- Upstream: [`openshift/cluster-olm-operator`](https://github.com/openshift/cluster-olm-operator)
+- Default: [`main`](https://github.com/KundanDhage/cluster-olm-operator/tree/main)
+- All branches: [https://github.com/KundanDhage/cluster-olm-operator/branches](https://github.com/KundanDhage/cluster-olm-operator/branches)
+
+| Branch | Open |
+| --- | --- |
+| `OCPBUGS-150878-stop-FeatureGateNewOLM` | [tree](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150878-stop-FeatureGateNewOLM) · [compare](https://github.com/KundanDhage/cluster-olm-operator/compare/main...OCPBUGS-150878-stop-FeatureGateNewOLM) |
 
 </details>
 
@@ -505,4 +521,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-18 09:14 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-18 09:45 UTC.</sub>
