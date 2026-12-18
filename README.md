@@ -9,7 +9,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **8** |
-| Open PRs in progress | **16** |
+| Open PRs in progress | **15** |
 | Upstream projects touched | **17** |
 | Forks on my account | **28** |
 
@@ -32,7 +32,7 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (16)</summary>
+<summary>Click to expand (15)</summary>
 
 | PR | Where |
 | --- | --- |
@@ -47,7 +47,6 @@ Merged pull requests landed in these projects:
 | [[Bugfix][MLA] Reject speculative decode + DCP without varlen support](https://github.com/vllm-project/vllm/pull/73999) | `vllm-project/vllm` |
 | [OCPBUGS-58071: Ensure AWSCluster public subnets for machines with publicIP](https://github.com/openshift/cluster-capi-operator/pull/746) | `openshift/cluster-capi-operator` |
 | [[Bugfix][Tool Calling] Allow underscore-prefixed identifiers in Llama 4 pythonic parser](https://github.com/vllm-project/vllm/pull/73988) | `vllm-project/vllm` |
-| [feat: add optional progress bar to Pipeline.run()](https://github.com/deepset-ai/haystack/pull/14160) | `deepset-ai/haystack` |
 | [Update LiteLLMModel default to Claude Sonnet 5.5](https://github.com/huggingface/smolagents/pull/3334) | `huggingface/smolagents` |
 | [feat: allow deleting kept resources on uninstall](https://github.com/helm/helm/pull/32802) | `helm/helm` |
 | [Allow KEDA minReplicas to be zero](https://github.com/fluxcd/flagger/pull/1970) | `fluxcd/flagger` |
@@ -521,4 +520,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-18 10:15 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-18 10:45 UTC.</sub>
