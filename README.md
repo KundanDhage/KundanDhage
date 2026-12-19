@@ -9,7 +9,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **8** |
-| Open PRs in progress | **15** |
+| Open PRs in progress | **16** |
 | Upstream projects touched | **17** |
 | Forks on my account | **28** |
 
@@ -32,10 +32,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (15)</summary>
+<summary>Click to expand (16)</summary>
 
 | PR | Where |
 | --- | --- |
+| [storage: ignore symlink permission bits in system check](https://github.com/podman-container-tools/container-libs/pull/1466) | `podman-container-tools/container-libs` |
 | [OCPBUGS-150878: stop referencing FeatureGateNewOLM in feature gate mapper](https://github.com/openshift/cluster-olm-operator/pull/287) | `openshift/cluster-olm-operator` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [image: continue credential lookup after per-UID auth.json permission denied](https://github.com/podman-container-tools/container-libs/pull/1461) | `podman-container-tools/container-libs` |
@@ -93,7 +94,7 @@ Merged pull requests landed in these projects:
 | [cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator) | [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator) | [`fix-awscluster-public-subnets`](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) |
 | [cluster-image-registry-operator](https://github.com/KundanDhage/cluster-image-registry-operator) | [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator) | [branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches) |
 | [cluster-olm-operator](https://github.com/KundanDhage/cluster-olm-operator) | [`openshift/cluster-olm-operator`](https://github.com/openshift/cluster-olm-operator) | [`OCPBUGS-150878-stop-FeatureGateNewOLM`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150878-stop-FeatureGateNewOLM) |
-| [container-libs](https://github.com/KundanDhage/container-libs) | [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs) | [`fix/linux-per-uid-auth-permission-continue`](https://github.com/KundanDhage/container-libs/tree/fix%2Flinux-per-uid-auth-permission-continue) |
+| [container-libs](https://github.com/KundanDhage/container-libs) | [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs) | [`fix/storage-check-symlink-mode-1416`](https://github.com/KundanDhage/container-libs/tree/fix%2Fstorage-check-symlink-mode-1416), [`fix/linux-per-uid-auth-permission-continue`](https://github.com/KundanDhage/container-libs/tree/fix%2Flinux-per-uid-auth-permission-continue) |
 | [coredns](https://github.com/KundanDhage/coredns) | [`coredns/coredns`](https://github.com/coredns/coredns) | [`kundandhage-update-go-toolchain`](https://github.com/KundanDhage/coredns/tree/kundandhage-update-go-toolchain) |
 | [first-contributions](https://github.com/KundanDhage/first-contributions) | [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions) | [`first_brach_demo`](https://github.com/KundanDhage/first-contributions/tree/first_brach_demo) |
 | [flagger](https://github.com/KundanDhage/flagger) | [`fluxcd/flagger`](https://github.com/fluxcd/flagger) | [`kundandhage-allow-keda-zero-replicas`](https://github.com/KundanDhage/flagger/tree/kundandhage-allow-keda-zero-replicas) |
@@ -249,7 +250,7 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>container-libs</code> ← podman-container-tools/container-libs (2 branches)</summary>
+<summary><code>container-libs</code> ← podman-container-tools/container-libs (3 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/container-libs](https://github.com/KundanDhage/container-libs)
 - Upstream: [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs)
@@ -258,6 +259,7 @@ _Only the default branch on this fork._
 
 | Branch | Open |
 | --- | --- |
+| `fix/storage-check-symlink-mode-1416` | [tree](https://github.com/KundanDhage/container-libs/tree/fix%2Fstorage-check-symlink-mode-1416) · [compare](https://github.com/KundanDhage/container-libs/compare/main...fix%2Fstorage-check-symlink-mode-1416) |
 | `fix/linux-per-uid-auth-permission-continue` | [tree](https://github.com/KundanDhage/container-libs/tree/fix%2Flinux-per-uid-auth-permission-continue) · [compare](https://github.com/KundanDhage/container-libs/compare/main...fix%2Flinux-per-uid-auth-permission-continue) |
 
 </details>
@@ -520,4 +522,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-19 10:40 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-19 11:10 UTC.</sub>
