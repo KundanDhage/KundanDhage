@@ -8,8 +8,8 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 
 | | Count |
 | --- | ---: |
-| Merged PRs | **8** |
-| Open PRs in progress | **14** |
+| Merged PRs | **9** |
+| Open PRs in progress | **13** |
 | Upstream projects touched | **16** |
 | Forks on my account | **28** |
 
@@ -25,6 +25,7 @@ Merged pull requests landed in these projects:
 | [installer](https://github.com/openshift/installer) | OpenShift | 2 |
 | [haystack](https://github.com/deepset-ai/haystack) | deepset-ai | 1 |
 | [first-contributions](https://github.com/firstcontributions/first-contributions) | firstcontributions | 1 |
+| [agentmesh](https://github.com/google/agentmesh) | Google | 1 |
 | [maglev](https://github.com/OneBusAway/maglev) | OneBusAway | 1 |
 
 ---
@@ -32,7 +33,7 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (14)</summary>
+<summary>Click to expand (13)</summary>
 
 | PR | Where |
 | --- | --- |
@@ -40,7 +41,6 @@ Merged pull requests landed in these projects:
 | [OCPBUGS-150878: stop referencing FeatureGateNewOLM in feature gate mapper](https://github.com/openshift/cluster-olm-operator/pull/287) | `openshift/cluster-olm-operator` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
 | [image: continue credential lookup after per-UID auth.json permission denied](https://github.com/podman-container-tools/container-libs/pull/1461) | `podman-container-tools/container-libs` |
-| [fix(security): address independent review findings from #996](https://github.com/google/agentmesh/pull/1094) | `google/agentmesh` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
@@ -56,10 +56,11 @@ Merged pull requests landed in these projects:
 ## Merged PRs
 
 <details>
-<summary>Click to expand (8)</summary>
+<summary>Click to expand (9)</summary>
 
 | PR | Project |
 | --- | --- |
+| [fix(security): address independent review findings from #996](https://github.com/google/agentmesh/pull/1094) | `google/agentmesh` |
 | [db: increase MySQL property value columns to LONGTEXT](https://github.com/buildbot/buildbot/pull/9332) | `buildbot/buildbot` |
 | [fix: honor encoding on JSONConverter sources](https://github.com/deepset-ai/haystack/pull/13973) | `deepset-ai/haystack` |
 | [Document API key enforcement for CDN deployments](https://github.com/OneBusAway/maglev/pull/1633) | `OneBusAway/maglev` |
@@ -520,4 +521,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-20 10:23 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-20 10:53 UTC.</sub>
