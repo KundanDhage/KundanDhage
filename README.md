@@ -9,9 +9,9 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **9** |
-| Open PRs in progress | **15** |
-| Upstream projects touched | **17** |
-| Forks on my account | **30** |
+| Open PRs in progress | **16** |
+| Upstream projects touched | **18** |
+| Forks on my account | **31** |
 
 ---
 
@@ -33,10 +33,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (15)</summary>
+<summary>Click to expand (16)</summary>
 
 | PR | Where |
 | --- | --- |
+| [feat(parallel): add web fetch component](https://github.com/deepset-ai/haystack-core-integrations/pull/4525) | `deepset-ai/haystack-core-integrations` |
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA gate check from OLMv1 QE tests](https://github.com/openshift/operator-framework-operator-controller/pull/884) | `openshift/operator-framework-operator-controller` |
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA feature gate mapping](https://github.com/openshift/cluster-olm-operator/pull/288) | `openshift/cluster-olm-operator` |
 | [storage: ignore symlink permission bits in system check](https://github.com/podman-container-tools/container-libs/pull/1466) | `podman-container-tools/container-libs` |
@@ -81,7 +82,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (30)</summary>
+<summary>Click to expand fork list (31)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -100,6 +101,7 @@ Merged pull requests landed in these projects:
 | [first-contributions](https://github.com/KundanDhage/first-contributions) | [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions) | [`first_brach_demo`](https://github.com/KundanDhage/first-contributions/tree/first_brach_demo) |
 | [flagger](https://github.com/KundanDhage/flagger) | [`fluxcd/flagger`](https://github.com/fluxcd/flagger) | [`kundandhage-allow-keda-zero-replicas`](https://github.com/KundanDhage/flagger/tree/kundandhage-allow-keda-zero-replicas) |
 | [haystack](https://github.com/KundanDhage/haystack) | [`deepset-ai/haystack`](https://github.com/deepset-ai/haystack) | [`fix/json-converter-encoding`](https://github.com/KundanDhage/haystack/tree/fix%2Fjson-converter-encoding), [`feat/pipeline-run-progress-bar`](https://github.com/KundanDhage/haystack/tree/feat%2Fpipeline-run-progress-bar) |
+| [haystack-core-integrations](https://github.com/KundanDhage/haystack-core-integrations) | [`deepset-ai/haystack-core-integrations`](https://github.com/deepset-ai/haystack-core-integrations) | [`kundandhage-issue-4513-changes`](https://github.com/KundanDhage/haystack-core-integrations/tree/kundandhage-issue-4513-changes) |
 | [helm](https://github.com/KundanDhage/helm) | [`helm/helm`](https://github.com/helm/helm) | [`kundandhage-delete-ignore-keep-policy`](https://github.com/KundanDhage/helm/tree/kundandhage-delete-ignore-keep-policy) |
 | [hive](https://github.com/KundanDhage/hive) | [`openshift/hive`](https://github.com/openshift/hive) | [branches](https://github.com/KundanDhage/hive/branches) |
 | [installer](https://github.com/KundanDhage/installer) | [`openshift/installer`](https://github.com/openshift/installer) | [`agent-persist-agent-config-file-data`](https://github.com/KundanDhage/installer/tree/agent-persist-agent-config-file-data), [`RFE-9944-scope-icsp-idms-check`](https://github.com/KundanDhage/installer/tree/RFE-9944-scope-icsp-idms-check) |
@@ -322,6 +324,20 @@ _Only the default branch on this fork._
 | --- | --- |
 | `fix/json-converter-encoding` | [tree](https://github.com/KundanDhage/haystack/tree/fix%2Fjson-converter-encoding) · [compare](https://github.com/KundanDhage/haystack/compare/main...fix%2Fjson-converter-encoding) |
 | `feat/pipeline-run-progress-bar` | [tree](https://github.com/KundanDhage/haystack/tree/feat%2Fpipeline-run-progress-bar) · [compare](https://github.com/KundanDhage/haystack/compare/main...feat%2Fpipeline-run-progress-bar) |
+
+</details>
+
+<details>
+<summary><code>haystack-core-integrations</code> ← deepset-ai/haystack-core-integrations (2 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/haystack-core-integrations](https://github.com/KundanDhage/haystack-core-integrations)
+- Upstream: [`deepset-ai/haystack-core-integrations`](https://github.com/deepset-ai/haystack-core-integrations)
+- Default: [`main`](https://github.com/KundanDhage/haystack-core-integrations/tree/main)
+- All branches: [https://github.com/KundanDhage/haystack-core-integrations/branches](https://github.com/KundanDhage/haystack-core-integrations/branches)
+
+| Branch | Open |
+| --- | --- |
+| `kundandhage-issue-4513-changes` | [tree](https://github.com/KundanDhage/haystack-core-integrations/tree/kundandhage-issue-4513-changes) · [compare](https://github.com/KundanDhage/haystack-core-integrations/compare/main...kundandhage-issue-4513-changes) |
 
 </details>
 
@@ -574,4 +590,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-21 15:00 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-21 15:31 UTC.</sub>
