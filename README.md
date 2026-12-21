@@ -9,8 +9,8 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **9** |
-| Open PRs in progress | **13** |
-| Upstream projects touched | **16** |
+| Open PRs in progress | **15** |
+| Upstream projects touched | **17** |
 | Forks on my account | **29** |
 
 ---
@@ -33,10 +33,12 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (13)</summary>
+<summary>Click to expand (15)</summary>
 
 | PR | Where |
 | --- | --- |
+| [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA gate check from OLMv1 QE tests](https://github.com/openshift/operator-framework-operator-controller/pull/884) | `openshift/operator-framework-operator-controller` |
+| [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA feature gate mapping](https://github.com/openshift/cluster-olm-operator/pull/288) | `openshift/cluster-olm-operator` |
 | [storage: ignore symlink permission bits in system check](https://github.com/podman-container-tools/container-libs/pull/1466) | `podman-container-tools/container-libs` |
 | [OCPBUGS-150878: stop referencing FeatureGateNewOLM in feature gate mapper](https://github.com/openshift/cluster-olm-operator/pull/287) | `openshift/cluster-olm-operator` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
@@ -92,7 +94,7 @@ Merged pull requests landed in these projects:
 | [calico](https://github.com/KundanDhage/calico) | [`projectcalico/calico`](https://github.com/projectcalico/calico) | [branches](https://github.com/KundanDhage/calico/branches) |
 | [cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator) | [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator) | [`fix-awscluster-public-subnets`](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) |
 | [cluster-image-registry-operator](https://github.com/KundanDhage/cluster-image-registry-operator) | [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator) | [branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches) |
-| [cluster-olm-operator](https://github.com/KundanDhage/cluster-olm-operator) | [`openshift/cluster-olm-operator`](https://github.com/openshift/cluster-olm-operator) | [`OCPBUGS-150878-stop-FeatureGateNewOLM`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150878-stop-FeatureGateNewOLM) |
+| [cluster-olm-operator](https://github.com/KundanDhage/cluster-olm-operator) | [`openshift/cluster-olm-operator`](https://github.com/openshift/cluster-olm-operator) | [`OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA), [`OCPBUGS-150878-stop-FeatureGateNewOLM`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150878-stop-FeatureGateNewOLM) |
 | [container-libs](https://github.com/KundanDhage/container-libs) | [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs) | [`fix/storage-check-symlink-mode-1416`](https://github.com/KundanDhage/container-libs/tree/fix%2Fstorage-check-symlink-mode-1416), [`fix/linux-per-uid-auth-permission-continue`](https://github.com/KundanDhage/container-libs/tree/fix%2Flinux-per-uid-auth-permission-continue) |
 | [coredns](https://github.com/KundanDhage/coredns) | [`coredns/coredns`](https://github.com/coredns/coredns) | [`kundandhage-update-go-toolchain`](https://github.com/KundanDhage/coredns/tree/kundandhage-update-go-toolchain) |
 | [first-contributions](https://github.com/KundanDhage/first-contributions) | [`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions) | [`first_brach_demo`](https://github.com/KundanDhage/first-contributions/tree/first_brach_demo) |
@@ -107,7 +109,7 @@ Merged pull requests landed in these projects:
 | [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
 | [ollama](https://github.com/KundanDhage/ollama) | [`ollama/ollama`](https://github.com/ollama/ollama) | [`fix/mlx-qwen4-concurrent-garbled-context`](https://github.com/KundanDhage/ollama/tree/fix%2Fmlx-qwen4-concurrent-garbled-context) |
 | [openshift-docs](https://github.com/KundanDhage/openshift-docs) | [`openshift/openshift-docs`](https://github.com/openshift/openshift-docs) | [branches](https://github.com/KundanDhage/openshift-docs/branches) |
-| [operator-framework-operator-controller](https://github.com/KundanDhage/operator-framework-operator-controller) | [`openshift/operator-framework-operator-controller`](https://github.com/openshift/operator-framework-operator-controller) | [branches](https://github.com/KundanDhage/operator-framework-operator-controller/branches) |
+| [operator-framework-operator-controller](https://github.com/KundanDhage/operator-framework-operator-controller) | [`openshift/operator-framework-operator-controller`](https://github.com/openshift/operator-framework-operator-controller) | [`OCPBUGS-150879-remove-webhook-featuregate`](https://github.com/KundanDhage/operator-framework-operator-controller/tree/OCPBUGS-150879-remove-webhook-featuregate) |
 | [pipecd](https://github.com/KundanDhage/pipecd) | [`pipe-cd/pipecd`](https://github.com/pipe-cd/pipecd) | [branches](https://github.com/KundanDhage/pipecd/branches) |
 | [pydantic-ai](https://github.com/KundanDhage/pydantic-ai) | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | [`fix/tool-output-limits-attachments`](https://github.com/KundanDhage/pydantic-ai/tree/fix%2Ftool-output-limits-attachments) |
 | [smolagents](https://github.com/KundanDhage/smolagents) | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | [`fix/run-result-token-usage-reset-false`](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false), [`fix/planning-missing-token-usage-none`](https://github.com/KundanDhage/smolagents/tree/fix%2Fplanning-missing-token-usage-none), [`fix/litellm-retired-default-model`](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) |
@@ -236,7 +238,7 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>cluster-olm-operator</code> ← openshift/cluster-olm-operator (2 branches)</summary>
+<summary><code>cluster-olm-operator</code> ← openshift/cluster-olm-operator (3 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/cluster-olm-operator](https://github.com/KundanDhage/cluster-olm-operator)
 - Upstream: [`openshift/cluster-olm-operator`](https://github.com/openshift/cluster-olm-operator)
@@ -245,6 +247,7 @@ _Only the default branch on this fork._
 
 | Branch | Open |
 | --- | --- |
+| `OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA` | [tree](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA) · [compare](https://github.com/KundanDhage/cluster-olm-operator/compare/main...OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA) |
 | `OCPBUGS-150878-stop-FeatureGateNewOLM` | [tree](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150878-stop-FeatureGateNewOLM) · [compare](https://github.com/KundanDhage/cluster-olm-operator/compare/main...OCPBUGS-150878-stop-FeatureGateNewOLM) |
 
 </details>
@@ -463,14 +466,16 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>operator-framework-operator-controller</code> ← openshift/operator-framework-operator-controller (1 branches)</summary>
+<summary><code>operator-framework-operator-controller</code> ← openshift/operator-framework-operator-controller (2 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/operator-framework-operator-controller](https://github.com/KundanDhage/operator-framework-operator-controller)
 - Upstream: [`openshift/operator-framework-operator-controller`](https://github.com/openshift/operator-framework-operator-controller)
 - Default: [`main`](https://github.com/KundanDhage/operator-framework-operator-controller/tree/main)
 - All branches: [https://github.com/KundanDhage/operator-framework-operator-controller/branches](https://github.com/KundanDhage/operator-framework-operator-controller/branches)
 
-_Only the default branch on this fork._
+| Branch | Open |
+| --- | --- |
+| `OCPBUGS-150879-remove-webhook-featuregate` | [tree](https://github.com/KundanDhage/operator-framework-operator-controller/tree/OCPBUGS-150879-remove-webhook-featuregate) · [compare](https://github.com/KundanDhage/operator-framework-operator-controller/compare/main...OCPBUGS-150879-remove-webhook-featuregate) |
 
 </details>
 
@@ -534,4 +539,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-21 05:11 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-21 05:41 UTC.</sub>
