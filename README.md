@@ -11,7 +11,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | Merged PRs | **9** |
 | Open PRs in progress | **13** |
 | Upstream projects touched | **16** |
-| Forks on my account | **28** |
+| Forks on my account | **29** |
 
 ---
 
@@ -79,7 +79,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (28)</summary>
+<summary>Click to expand fork list (29)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -107,6 +107,7 @@ Merged pull requests landed in these projects:
 | [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
 | [ollama](https://github.com/KundanDhage/ollama) | [`ollama/ollama`](https://github.com/ollama/ollama) | [`fix/mlx-qwen4-concurrent-garbled-context`](https://github.com/KundanDhage/ollama/tree/fix%2Fmlx-qwen4-concurrent-garbled-context) |
 | [openshift-docs](https://github.com/KundanDhage/openshift-docs) | [`openshift/openshift-docs`](https://github.com/openshift/openshift-docs) | [branches](https://github.com/KundanDhage/openshift-docs/branches) |
+| [operator-framework-operator-controller](https://github.com/KundanDhage/operator-framework-operator-controller) | [`openshift/operator-framework-operator-controller`](https://github.com/openshift/operator-framework-operator-controller) | [branches](https://github.com/KundanDhage/operator-framework-operator-controller/branches) |
 | [pipecd](https://github.com/KundanDhage/pipecd) | [`pipe-cd/pipecd`](https://github.com/pipe-cd/pipecd) | [branches](https://github.com/KundanDhage/pipecd/branches) |
 | [pydantic-ai](https://github.com/KundanDhage/pydantic-ai) | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | [`fix/tool-output-limits-attachments`](https://github.com/KundanDhage/pydantic-ai/tree/fix%2Ftool-output-limits-attachments) |
 | [smolagents](https://github.com/KundanDhage/smolagents) | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | [`fix/run-result-token-usage-reset-false`](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false), [`fix/planning-missing-token-usage-none`](https://github.com/KundanDhage/smolagents/tree/fix%2Fplanning-missing-token-usage-none), [`fix/litellm-retired-default-model`](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) |
@@ -462,6 +463,18 @@ _Only the default branch on this fork._
 </details>
 
 <details>
+<summary><code>operator-framework-operator-controller</code> ← openshift/operator-framework-operator-controller (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/operator-framework-operator-controller](https://github.com/KundanDhage/operator-framework-operator-controller)
+- Upstream: [`openshift/operator-framework-operator-controller`](https://github.com/openshift/operator-framework-operator-controller)
+- Default: [`main`](https://github.com/KundanDhage/operator-framework-operator-controller/tree/main)
+- All branches: [https://github.com/KundanDhage/operator-framework-operator-controller/branches](https://github.com/KundanDhage/operator-framework-operator-controller/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
 <summary><code>pipecd</code> ← pipe-cd/pipecd (1 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/pipecd](https://github.com/KundanDhage/pipecd)
@@ -521,4 +534,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-21 04:40 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-21 05:11 UTC.</sub>
