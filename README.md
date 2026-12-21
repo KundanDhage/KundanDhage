@@ -11,7 +11,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | Merged PRs | **9** |
 | Open PRs in progress | **15** |
 | Upstream projects touched | **17** |
-| Forks on my account | **29** |
+| Forks on my account | **30** |
 
 ---
 
@@ -81,7 +81,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (29)</summary>
+<summary>Click to expand fork list (30)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -104,6 +104,7 @@ Merged pull requests landed in these projects:
 | [hive](https://github.com/KundanDhage/hive) | [`openshift/hive`](https://github.com/openshift/hive) | [branches](https://github.com/KundanDhage/hive/branches) |
 | [installer](https://github.com/KundanDhage/installer) | [`openshift/installer`](https://github.com/openshift/installer) | [`agent-persist-agent-config-file-data`](https://github.com/KundanDhage/installer/tree/agent-persist-agent-config-file-data), [`RFE-9944-scope-icsp-idms-check`](https://github.com/KundanDhage/installer/tree/RFE-9944-scope-icsp-idms-check) |
 | [kubevirt](https://github.com/KundanDhage/kubevirt) | [`kubevirt/kubevirt`](https://github.com/kubevirt/kubevirt) | [`fix/virt-launcher-default-seccomp-runtime-default`](https://github.com/KundanDhage/kubevirt/tree/fix%2Fvirt-launcher-default-seccomp-runtime-default) |
+| [langgraph](https://github.com/KundanDhage/langgraph) | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | [`worktree-refactor-error-handler-as-policy`](https://github.com/KundanDhage/langgraph/tree/worktree-refactor-error-handler-as-policy), [`worktree-explore-subgraph-replay`](https://github.com/KundanDhage/langgraph/tree/worktree-explore-subgraph-replay), [`wfh/0.6.6`](https://github.com/KundanDhage/langgraph/tree/wfh%2F0.6.6), [`wfh/winpaths`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fwinpaths), [`wfh/verify`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fverify), [`wfh/_/validate_native_time`](https://github.com/KundanDhage/langgraph/tree/wfh%2F_%2Fvalidate_native_time), [`wfh/validate_again`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fvalidate_again), [`wfh/update-stae-modifier`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fupdate-stae-modifier), [+22 more](https://github.com/KundanDhage/langgraph/branches) |
 | [lightspeed-agentic-operator](https://github.com/KundanDhage/lightspeed-agentic-operator) | [`openshift/lightspeed-agentic-operator`](https://github.com/openshift/lightspeed-agentic-operator) | [branches](https://github.com/KundanDhage/lightspeed-agentic-operator/branches) |
 | [maglev](https://github.com/KundanDhage/maglev) | [`OneBusAway/maglev`](https://github.com/OneBusAway/maglev) | [`verify-trips-for-location`](https://github.com/KundanDhage/maglev/tree/verify-trips-for-location), [`trips-for-location`](https://github.com/KundanDhage/maglev/tree/trips-for-location), [`specs`](https://github.com/KundanDhage/maglev/tree/specs), [`refactor/typed-trip-details-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-trip-details-tests), [`refactor/typed-shapes-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-shapes-tests), [`refactor/typed-id-list-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-id-list-tests), [`refactor/typed-entry-response`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-entry-response), [`refactor/typed-arrivals-and-departures-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-arrivals-and-departures-tests), [+21 more](https://github.com/KundanDhage/maglev/branches) |
 | [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
@@ -380,6 +381,40 @@ _Only the default branch on this fork._
 </details>
 
 <details>
+<summary><code>langgraph</code> ← langchain-ai/langgraph (388 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/langgraph](https://github.com/KundanDhage/langgraph)
+- Upstream: [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph)
+- Default: [`main`](https://github.com/KundanDhage/langgraph/tree/main)
+- All branches: [https://github.com/KundanDhage/langgraph/branches](https://github.com/KundanDhage/langgraph/branches)
+
+| Branch | Open |
+| --- | --- |
+| `worktree-refactor-error-handler-as-policy` | [tree](https://github.com/KundanDhage/langgraph/tree/worktree-refactor-error-handler-as-policy) · [compare](https://github.com/KundanDhage/langgraph/compare/main...worktree-refactor-error-handler-as-policy) |
+| `worktree-explore-subgraph-replay` | [tree](https://github.com/KundanDhage/langgraph/tree/worktree-explore-subgraph-replay) · [compare](https://github.com/KundanDhage/langgraph/compare/main...worktree-explore-subgraph-replay) |
+| `wfh/0.6.6` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2F0.6.6) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2F0.6.6) |
+| `wfh/winpaths` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fwinpaths) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fwinpaths) |
+| `wfh/verify` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fverify) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fverify) |
+| `wfh/_/validate_native_time` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2F_%2Fvalidate_native_time) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2F_%2Fvalidate_native_time) |
+| `wfh/validate_again` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fvalidate_again) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fvalidate_again) |
+| `wfh/update-stae-modifier` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fupdate-stae-modifier) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fupdate-stae-modifier) |
+| `wfh/update_type` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fupdate_type) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fupdate_type) |
+| `wfh/update_doc` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fupdate_doc) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fupdate_doc) |
+| `wfh/update_dev_msg` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fupdate_dev_msg) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fupdate_dev_msg) |
+| `wfh/trigger_changelog` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Ftrigger_changelog) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Ftrigger_changelog) |
+| `wfh/topology` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Ftopology) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Ftopology) |
+| `wfh/testpypi_pyproject` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Ftestpypi_pyproject) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Ftestpypi_pyproject) |
+| `wfh/tavilyp2` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Ftavilyp2) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Ftavilyp2) |
+| `wfh/swr_cache` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fswr_cache) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fswr_cache) |
+| `wfh/store/avs` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fstore%2Favs) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fstore%2Favs) |
+| `wfh/store/avs_backup` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fstore%2Favs_backup) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fstore%2Favs_backup) |
+| `wfh/stateinjection` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fstateinjection) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fstateinjection) |
+| `wfh/simple_scaling` | [tree](https://github.com/KundanDhage/langgraph/tree/wfh%2Fsimple_scaling) · [compare](https://github.com/KundanDhage/langgraph/compare/main...wfh%2Fsimple_scaling) |
+| … | [see all 388 branches](https://github.com/KundanDhage/langgraph/branches) |
+
+</details>
+
+<details>
 <summary><code>lightspeed-agentic-operator</code> ← openshift/lightspeed-agentic-operator (1 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/lightspeed-agentic-operator](https://github.com/KundanDhage/lightspeed-agentic-operator)
@@ -539,4 +574,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-21 06:12 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-21 06:42 UTC.</sub>
