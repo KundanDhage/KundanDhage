@@ -11,7 +11,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | Merged PRs | **9** |
 | Open PRs in progress | **16** |
 | Upstream projects touched | **18** |
-| Forks on my account | **31** |
+| Forks on my account | **32** |
 
 ---
 
@@ -82,7 +82,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (31)</summary>
+<summary>Click to expand fork list (32)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -94,6 +94,7 @@ Merged pull requests landed in these projects:
 | [buildbot](https://github.com/KundanDhage/buildbot) | [`buildbot/buildbot`](https://github.com/buildbot/buildbot) | [`kundandhage-mysql-properties-longtext`](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext), [`kundandhage-git-export-subtree-tests`](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests), [`kundandhage-fix-gitlab-group-pagination`](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination) |
 | [calico](https://github.com/KundanDhage/calico) | [`projectcalico/calico`](https://github.com/projectcalico/calico) | [branches](https://github.com/KundanDhage/calico/branches) |
 | [cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator) | [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator) | [`fix-awscluster-public-subnets`](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) |
+| [cluster-config-operator](https://github.com/KundanDhage/cluster-config-operator) | [`openshift/cluster-config-operator`](https://github.com/openshift/cluster-config-operator) | [branches](https://github.com/KundanDhage/cluster-config-operator/branches) |
 | [cluster-image-registry-operator](https://github.com/KundanDhage/cluster-image-registry-operator) | [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator) | [branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches) |
 | [cluster-olm-operator](https://github.com/KundanDhage/cluster-olm-operator) | [`openshift/cluster-olm-operator`](https://github.com/openshift/cluster-olm-operator) | [`OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA), [`OCPBUGS-150878-stop-FeatureGateNewOLM`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150878-stop-FeatureGateNewOLM) |
 | [container-libs](https://github.com/KundanDhage/container-libs) | [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs) | [`fix/storage-check-symlink-mode-1416`](https://github.com/KundanDhage/container-libs/tree/fix%2Fstorage-check-symlink-mode-1416), [`fix/linux-per-uid-auth-permission-continue`](https://github.com/KundanDhage/container-libs/tree/fix%2Flinux-per-uid-auth-permission-continue) |
@@ -225,6 +226,18 @@ _Only the default branch on this fork._
 | Branch | Open |
 | --- | --- |
 | `fix-awscluster-public-subnets` | [tree](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) · [compare](https://github.com/KundanDhage/cluster-capi-operator/compare/main...fix-awscluster-public-subnets) |
+
+</details>
+
+<details>
+<summary><code>cluster-config-operator</code> ← openshift/cluster-config-operator (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/cluster-config-operator](https://github.com/KundanDhage/cluster-config-operator)
+- Upstream: [`openshift/cluster-config-operator`](https://github.com/openshift/cluster-config-operator)
+- Default: [`main`](https://github.com/KundanDhage/cluster-config-operator/tree/main)
+- All branches: [https://github.com/KundanDhage/cluster-config-operator/branches](https://github.com/KundanDhage/cluster-config-operator/branches)
+
+_Only the default branch on this fork._
 
 </details>
 
@@ -590,4 +603,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-23 08:33 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-23 09:03 UTC.</sub>
