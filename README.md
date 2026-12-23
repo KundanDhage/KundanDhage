@@ -9,8 +9,8 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **9** |
-| Open PRs in progress | **16** |
-| Upstream projects touched | **18** |
+| Open PRs in progress | **18** |
+| Upstream projects touched | **19** |
 | Forks on my account | **32** |
 
 ---
@@ -33,10 +33,12 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (16)</summary>
+<summary>Click to expand (18)</summary>
 
 | PR | Where |
 | --- | --- |
+| [OCPBUGS-34709: dedupe CustomNoUpgrade enabled/disabled feature gates](https://github.com/openshift/cluster-config-operator/pull/538) | `openshift/cluster-config-operator` |
+| [OCPBUGS-34709: dedupe CustomNoUpgrade enabled/disabled feature gates in render](https://github.com/openshift/api/pull/3258) | `openshift/api` |
 | [feat(parallel): add web fetch component](https://github.com/deepset-ai/haystack-core-integrations/pull/4525) | `deepset-ai/haystack-core-integrations` |
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA gate check from OLMv1 QE tests](https://github.com/openshift/operator-framework-operator-controller/pull/884) | `openshift/operator-framework-operator-controller` |
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA feature gate mapping](https://github.com/openshift/cluster-olm-operator/pull/288) | `openshift/cluster-olm-operator` |
@@ -89,12 +91,12 @@ Merged pull requests landed in these projects:
 | [adk-python](https://github.com/KundanDhage/adk-python) | [`google/adk-python`](https://github.com/google/adk-python) | [`fix/8378-conversation-termination-reason`](https://github.com/KundanDhage/adk-python/tree/fix%2F8378-conversation-termination-reason) |
 | [agentmesh](https://github.com/KundanDhage/agentmesh) | [`google/agentmesh`](https://github.com/google/agentmesh) | [`fix/issue-996-security-review`](https://github.com/KundanDhage/agentmesh/tree/fix%2Fissue-996-security-review) |
 | [anneal](https://github.com/KundanDhage/anneal) | [`google/anneal`](https://github.com/google/anneal) | [branches](https://github.com/KundanDhage/anneal/branches) |
-| [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [`RFE-10219-reject-conflicting-storage-backends`](https://github.com/KundanDhage/api/tree/RFE-10219-reject-conflicting-storage-backends) |
+| [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [`RFE-10219-reject-conflicting-storage-backends`](https://github.com/KundanDhage/api/tree/RFE-10219-reject-conflicting-storage-backends), [`OCPBUGS-34709-dedupe-custom-no-upgrade-feature-gates`](https://github.com/KundanDhage/api/tree/OCPBUGS-34709-dedupe-custom-no-upgrade-feature-gates) |
 | [Bollywood-Data](https://github.com/KundanDhage/Bollywood-Data) | [`BollywoodData/Bollywood-Data`](https://github.com/BollywoodData/Bollywood-Data) | [branches](https://github.com/KundanDhage/Bollywood-Data/branches) |
 | [buildbot](https://github.com/KundanDhage/buildbot) | [`buildbot/buildbot`](https://github.com/buildbot/buildbot) | [`kundandhage-mysql-properties-longtext`](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext), [`kundandhage-git-export-subtree-tests`](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests), [`kundandhage-fix-gitlab-group-pagination`](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination) |
 | [calico](https://github.com/KundanDhage/calico) | [`projectcalico/calico`](https://github.com/projectcalico/calico) | [branches](https://github.com/KundanDhage/calico/branches) |
 | [cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator) | [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator) | [`fix-awscluster-public-subnets`](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) |
-| [cluster-config-operator](https://github.com/KundanDhage/cluster-config-operator) | [`openshift/cluster-config-operator`](https://github.com/openshift/cluster-config-operator) | [branches](https://github.com/KundanDhage/cluster-config-operator/branches) |
+| [cluster-config-operator](https://github.com/KundanDhage/cluster-config-operator) | [`openshift/cluster-config-operator`](https://github.com/openshift/cluster-config-operator) | [`fix/ocpbugs-34709-dedupe-custom-feature-gates`](https://github.com/KundanDhage/cluster-config-operator/tree/fix%2Focpbugs-34709-dedupe-custom-feature-gates) |
 | [cluster-image-registry-operator](https://github.com/KundanDhage/cluster-image-registry-operator) | [`openshift/cluster-image-registry-operator`](https://github.com/openshift/cluster-image-registry-operator) | [branches](https://github.com/KundanDhage/cluster-image-registry-operator/branches) |
 | [cluster-olm-operator](https://github.com/KundanDhage/cluster-olm-operator) | [`openshift/cluster-olm-operator`](https://github.com/openshift/cluster-olm-operator) | [`OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150879-remove-NewOLMWebhookProviderOpenshiftServiceCA), [`OCPBUGS-150878-stop-FeatureGateNewOLM`](https://github.com/KundanDhage/cluster-olm-operator/tree/OCPBUGS-150878-stop-FeatureGateNewOLM) |
 | [container-libs](https://github.com/KundanDhage/container-libs) | [`podman-container-tools/container-libs`](https://github.com/podman-container-tools/container-libs) | [`fix/storage-check-symlink-mode-1416`](https://github.com/KundanDhage/container-libs/tree/fix%2Fstorage-check-symlink-mode-1416), [`fix/linux-per-uid-auth-permission-continue`](https://github.com/KundanDhage/container-libs/tree/fix%2Flinux-per-uid-auth-permission-continue) |
@@ -162,7 +164,7 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>api</code> ← openshift/api (2 branches)</summary>
+<summary><code>api</code> ← openshift/api (3 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/api](https://github.com/KundanDhage/api)
 - Upstream: [`openshift/api`](https://github.com/openshift/api)
@@ -172,6 +174,7 @@ _Only the default branch on this fork._
 | Branch | Open |
 | --- | --- |
 | `RFE-10219-reject-conflicting-storage-backends` | [tree](https://github.com/KundanDhage/api/tree/RFE-10219-reject-conflicting-storage-backends) · [compare](https://github.com/KundanDhage/api/compare/master...RFE-10219-reject-conflicting-storage-backends) |
+| `OCPBUGS-34709-dedupe-custom-no-upgrade-feature-gates` | [tree](https://github.com/KundanDhage/api/tree/OCPBUGS-34709-dedupe-custom-no-upgrade-feature-gates) · [compare](https://github.com/KundanDhage/api/compare/master...OCPBUGS-34709-dedupe-custom-no-upgrade-feature-gates) |
 
 </details>
 
@@ -230,14 +233,16 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>cluster-config-operator</code> ← openshift/cluster-config-operator (1 branches)</summary>
+<summary><code>cluster-config-operator</code> ← openshift/cluster-config-operator (2 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/cluster-config-operator](https://github.com/KundanDhage/cluster-config-operator)
 - Upstream: [`openshift/cluster-config-operator`](https://github.com/openshift/cluster-config-operator)
 - Default: [`main`](https://github.com/KundanDhage/cluster-config-operator/tree/main)
 - All branches: [https://github.com/KundanDhage/cluster-config-operator/branches](https://github.com/KundanDhage/cluster-config-operator/branches)
 
-_Only the default branch on this fork._
+| Branch | Open |
+| --- | --- |
+| `fix/ocpbugs-34709-dedupe-custom-feature-gates` | [tree](https://github.com/KundanDhage/cluster-config-operator/tree/fix%2Focpbugs-34709-dedupe-custom-feature-gates) · [compare](https://github.com/KundanDhage/cluster-config-operator/compare/main...fix%2Focpbugs-34709-dedupe-custom-feature-gates) |
 
 </details>
 
@@ -603,4 +608,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-23 09:03 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-23 09:33 UTC.</sub>
