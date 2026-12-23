@@ -37,8 +37,8 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
-| [OCPBUGS-34709: dedupe CustomNoUpgrade enabled/disabled feature gates](https://github.com/openshift/cluster-config-operator/pull/538) | `openshift/cluster-config-operator` |
 | [OCPBUGS-34709: dedupe CustomNoUpgrade enabled/disabled feature gates in render](https://github.com/openshift/api/pull/3258) | `openshift/api` |
+| [OCPBUGS-34709: dedupe CustomNoUpgrade enabled/disabled feature gates](https://github.com/openshift/cluster-config-operator/pull/538) | `openshift/cluster-config-operator` |
 | [feat(parallel): add web fetch component](https://github.com/deepset-ai/haystack-core-integrations/pull/4525) | `deepset-ai/haystack-core-integrations` |
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA gate check from OLMv1 QE tests](https://github.com/openshift/operator-framework-operator-controller/pull/884) | `openshift/operator-framework-operator-controller` |
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA feature gate mapping](https://github.com/openshift/cluster-olm-operator/pull/288) | `openshift/cluster-olm-operator` |
@@ -608,4 +608,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-23 09:33 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-23 10:04 UTC.</sub>
