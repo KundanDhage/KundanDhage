@@ -9,9 +9,9 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **9** |
-| Open PRs in progress | **18** |
+| Open PRs in progress | **19** |
 | Upstream projects touched | **19** |
-| Forks on my account | **32** |
+| Forks on my account | **33** |
 
 ---
 
@@ -33,10 +33,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (18)</summary>
+<summary>Click to expand (19)</summary>
 
 | PR | Where |
 | --- | --- |
+| [www: support bcrypt and other htpasswd hashes in HTPasswdAuth](https://github.com/buildbot/buildbot/pull/9443) | `buildbot/buildbot` |
 | [OCPBUGS-150878: stop referencing FeatureGateNewOLM in feature gate mapper](https://github.com/openshift/cluster-olm-operator/pull/287) | `openshift/cluster-olm-operator` |
 | [OCPBUGS-34709: dedupe CustomNoUpgrade enabled/disabled feature gates in render](https://github.com/openshift/api/pull/3258) | `openshift/api` |
 | [OCPBUGS-34709: dedupe CustomNoUpgrade enabled/disabled feature gates](https://github.com/openshift/cluster-config-operator/pull/538) | `openshift/cluster-config-operator` |
@@ -84,7 +85,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (32)</summary>
+<summary>Click to expand fork list (33)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -93,7 +94,7 @@ Merged pull requests landed in these projects:
 | [anneal](https://github.com/KundanDhage/anneal) | [`google/anneal`](https://github.com/google/anneal) | [branches](https://github.com/KundanDhage/anneal/branches) |
 | [api](https://github.com/KundanDhage/api) | [`openshift/api`](https://github.com/openshift/api) | [`RFE-10219-reject-conflicting-storage-backends`](https://github.com/KundanDhage/api/tree/RFE-10219-reject-conflicting-storage-backends), [`OCPBUGS-34709-dedupe-custom-no-upgrade-feature-gates`](https://github.com/KundanDhage/api/tree/OCPBUGS-34709-dedupe-custom-no-upgrade-feature-gates) |
 | [Bollywood-Data](https://github.com/KundanDhage/Bollywood-Data) | [`BollywoodData/Bollywood-Data`](https://github.com/BollywoodData/Bollywood-Data) | [branches](https://github.com/KundanDhage/Bollywood-Data/branches) |
-| [buildbot](https://github.com/KundanDhage/buildbot) | [`buildbot/buildbot`](https://github.com/buildbot/buildbot) | [`kundandhage-mysql-properties-longtext`](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext), [`kundandhage-git-export-subtree-tests`](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests), [`kundandhage-fix-gitlab-group-pagination`](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination) |
+| [buildbot](https://github.com/KundanDhage/buildbot) | [`buildbot/buildbot`](https://github.com/buildbot/buildbot) | [`kundandhage-mysql-properties-longtext`](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext), [`kundandhage-git-export-subtree-tests`](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests), [`kundandhage-fix-gitlab-group-pagination`](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination), [`fix/htpasswd-bcrypt-9124`](https://github.com/KundanDhage/buildbot/tree/fix%2Fhtpasswd-bcrypt-9124) |
 | [calico](https://github.com/KundanDhage/calico) | [`projectcalico/calico`](https://github.com/projectcalico/calico) | [branches](https://github.com/KundanDhage/calico/branches) |
 | [cluster-capi-operator](https://github.com/KundanDhage/cluster-capi-operator) | [`openshift/cluster-capi-operator`](https://github.com/openshift/cluster-capi-operator) | [`fix-awscluster-public-subnets`](https://github.com/KundanDhage/cluster-capi-operator/tree/fix-awscluster-public-subnets) |
 | [cluster-config-operator](https://github.com/KundanDhage/cluster-config-operator) | [`openshift/cluster-config-operator`](https://github.com/openshift/cluster-config-operator) | [`fix/ocpbugs-34709-dedupe-custom-feature-gates`](https://github.com/KundanDhage/cluster-config-operator/tree/fix%2Focpbugs-34709-dedupe-custom-feature-gates) |
@@ -111,6 +112,7 @@ Merged pull requests landed in these projects:
 | [kubevirt](https://github.com/KundanDhage/kubevirt) | [`kubevirt/kubevirt`](https://github.com/kubevirt/kubevirt) | [`fix/virt-launcher-default-seccomp-runtime-default`](https://github.com/KundanDhage/kubevirt/tree/fix%2Fvirt-launcher-default-seccomp-runtime-default) |
 | [langgraph](https://github.com/KundanDhage/langgraph) | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | [`worktree-refactor-error-handler-as-policy`](https://github.com/KundanDhage/langgraph/tree/worktree-refactor-error-handler-as-policy), [`worktree-explore-subgraph-replay`](https://github.com/KundanDhage/langgraph/tree/worktree-explore-subgraph-replay), [`wfh/0.6.6`](https://github.com/KundanDhage/langgraph/tree/wfh%2F0.6.6), [`wfh/winpaths`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fwinpaths), [`wfh/verify`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fverify), [`wfh/_/validate_native_time`](https://github.com/KundanDhage/langgraph/tree/wfh%2F_%2Fvalidate_native_time), [`wfh/validate_again`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fvalidate_again), [`wfh/update-stae-modifier`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fupdate-stae-modifier), [+22 more](https://github.com/KundanDhage/langgraph/branches) |
 | [lightspeed-agentic-operator](https://github.com/KundanDhage/lightspeed-agentic-operator) | [`openshift/lightspeed-agentic-operator`](https://github.com/openshift/lightspeed-agentic-operator) | [branches](https://github.com/KundanDhage/lightspeed-agentic-operator/branches) |
+| [llm-d](https://github.com/KundanDhage/llm-d) | [`llm-d/llm-d`](https://github.com/llm-d/llm-d) | [branches](https://github.com/KundanDhage/llm-d/branches) |
 | [maglev](https://github.com/KundanDhage/maglev) | [`OneBusAway/maglev`](https://github.com/OneBusAway/maglev) | [`verify-trips-for-location`](https://github.com/KundanDhage/maglev/tree/verify-trips-for-location), [`trips-for-location`](https://github.com/KundanDhage/maglev/tree/trips-for-location), [`specs`](https://github.com/KundanDhage/maglev/tree/specs), [`refactor/typed-trip-details-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-trip-details-tests), [`refactor/typed-shapes-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-shapes-tests), [`refactor/typed-id-list-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-id-list-tests), [`refactor/typed-entry-response`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-entry-response), [`refactor/typed-arrivals-and-departures-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-arrivals-and-departures-tests), [+21 more](https://github.com/KundanDhage/maglev/branches) |
 | [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
 | [ollama](https://github.com/KundanDhage/ollama) | [`ollama/ollama`](https://github.com/ollama/ollama) | [`fix/mlx-qwen4-concurrent-garbled-context`](https://github.com/KundanDhage/ollama/tree/fix%2Fmlx-qwen4-concurrent-garbled-context) |
@@ -191,7 +193,7 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>buildbot</code> ← buildbot/buildbot (4 branches)</summary>
+<summary><code>buildbot</code> ← buildbot/buildbot (5 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/buildbot](https://github.com/KundanDhage/buildbot)
 - Upstream: [`buildbot/buildbot`](https://github.com/buildbot/buildbot)
@@ -203,6 +205,7 @@ _Only the default branch on this fork._
 | `kundandhage-mysql-properties-longtext` | [tree](https://github.com/KundanDhage/buildbot/tree/kundandhage-mysql-properties-longtext) · [compare](https://github.com/KundanDhage/buildbot/compare/master...kundandhage-mysql-properties-longtext) |
 | `kundandhage-git-export-subtree-tests` | [tree](https://github.com/KundanDhage/buildbot/tree/kundandhage-git-export-subtree-tests) · [compare](https://github.com/KundanDhage/buildbot/compare/master...kundandhage-git-export-subtree-tests) |
 | `kundandhage-fix-gitlab-group-pagination` | [tree](https://github.com/KundanDhage/buildbot/tree/kundandhage-fix-gitlab-group-pagination) · [compare](https://github.com/KundanDhage/buildbot/compare/master...kundandhage-fix-gitlab-group-pagination) |
+| `fix/htpasswd-bcrypt-9124` | [tree](https://github.com/KundanDhage/buildbot/tree/fix%2Fhtpasswd-bcrypt-9124) · [compare](https://github.com/KundanDhage/buildbot/compare/master...fix%2Fhtpasswd-bcrypt-9124) |
 
 </details>
 
@@ -461,6 +464,18 @@ _Only the default branch on this fork._
 </details>
 
 <details>
+<summary><code>llm-d</code> ← llm-d/llm-d (1 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/llm-d](https://github.com/KundanDhage/llm-d)
+- Upstream: [`llm-d/llm-d`](https://github.com/llm-d/llm-d)
+- Default: [`main`](https://github.com/KundanDhage/llm-d/tree/main)
+- All branches: [https://github.com/KundanDhage/llm-d/branches](https://github.com/KundanDhage/llm-d/branches)
+
+_Only the default branch on this fork._
+
+</details>
+
+<details>
 <summary><code>maglev</code> ← OneBusAway/maglev (57 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/maglev](https://github.com/KundanDhage/maglev)
@@ -608,4 +623,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-25 14:27 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-25 14:58 UTC.</sub>
