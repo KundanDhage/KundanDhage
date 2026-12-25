@@ -9,9 +9,9 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **9** |
-| Open PRs in progress | **19** |
-| Upstream projects touched | **19** |
-| Forks on my account | **33** |
+| Open PRs in progress | **21** |
+| Upstream projects touched | **21** |
+| Forks on my account | **34** |
 
 ---
 
@@ -33,10 +33,12 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (19)</summary>
+<summary>Click to expand (21)</summary>
 
 | PR | Where |
 | --- | --- |
+| [feat(tracing): set gen_ai.conversation.id for session fairness sources](https://github.com/llm-d/llm-d-router/pull/6089) | `llm-d/llm-d-router` |
+| [docs(observability): sample sessions by gen_ai.conversation.id](https://github.com/llm-d/llm-d/pull/3398) | `llm-d/llm-d` |
 | [www: support bcrypt and other htpasswd hashes in HTPasswdAuth](https://github.com/buildbot/buildbot/pull/9443) | `buildbot/buildbot` |
 | [OCPBUGS-150878: stop referencing FeatureGateNewOLM in feature gate mapper](https://github.com/openshift/cluster-olm-operator/pull/287) | `openshift/cluster-olm-operator` |
 | [OCPBUGS-34709: dedupe CustomNoUpgrade enabled/disabled feature gates in render](https://github.com/openshift/api/pull/3258) | `openshift/api` |
@@ -85,7 +87,7 @@ Merged pull requests landed in these projects:
 - [Search forks](https://github.com/search?q=user%3AKundanDhage+fork%3Aonly&type=repositories)
 
 <details>
-<summary>Click to expand fork list (33)</summary>
+<summary>Click to expand fork list (34)</summary>
 
 | Fork | Upstream | Work branches |
 | --- | --- | --- |
@@ -112,7 +114,8 @@ Merged pull requests landed in these projects:
 | [kubevirt](https://github.com/KundanDhage/kubevirt) | [`kubevirt/kubevirt`](https://github.com/kubevirt/kubevirt) | [`fix/virt-launcher-default-seccomp-runtime-default`](https://github.com/KundanDhage/kubevirt/tree/fix%2Fvirt-launcher-default-seccomp-runtime-default) |
 | [langgraph](https://github.com/KundanDhage/langgraph) | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | [`worktree-refactor-error-handler-as-policy`](https://github.com/KundanDhage/langgraph/tree/worktree-refactor-error-handler-as-policy), [`worktree-explore-subgraph-replay`](https://github.com/KundanDhage/langgraph/tree/worktree-explore-subgraph-replay), [`wfh/0.6.6`](https://github.com/KundanDhage/langgraph/tree/wfh%2F0.6.6), [`wfh/winpaths`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fwinpaths), [`wfh/verify`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fverify), [`wfh/_/validate_native_time`](https://github.com/KundanDhage/langgraph/tree/wfh%2F_%2Fvalidate_native_time), [`wfh/validate_again`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fvalidate_again), [`wfh/update-stae-modifier`](https://github.com/KundanDhage/langgraph/tree/wfh%2Fupdate-stae-modifier), [+22 more](https://github.com/KundanDhage/langgraph/branches) |
 | [lightspeed-agentic-operator](https://github.com/KundanDhage/lightspeed-agentic-operator) | [`openshift/lightspeed-agentic-operator`](https://github.com/openshift/lightspeed-agentic-operator) | [branches](https://github.com/KundanDhage/lightspeed-agentic-operator/branches) |
-| [llm-d](https://github.com/KundanDhage/llm-d) | [`llm-d/llm-d`](https://github.com/llm-d/llm-d) | [branches](https://github.com/KundanDhage/llm-d/branches) |
+| [llm-d](https://github.com/KundanDhage/llm-d) | [`llm-d/llm-d`](https://github.com/llm-d/llm-d) | [`issue-3390-gen-ai-conversation-id`](https://github.com/KundanDhage/llm-d/tree/issue-3390-gen-ai-conversation-id) |
+| [llm-d-router](https://github.com/KundanDhage/llm-d-router) | [`llm-d/llm-d-router`](https://github.com/llm-d/llm-d-router) | [`zetxqx/session-state-tenant-key`](https://github.com/KundanDhage/llm-d-router/tree/zetxqx%2Fsession-state-tenant-key), [`sagearc/coordinator-pd-prefill-stream`](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-prefill-stream), [`sagearc/coordinator-pd-pending-prefill`](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-pending-prefill), [`sagearc/coordinator-pd-generate-body`](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-generate-body), [`sagearc/coordinator-pd-envoy`](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-envoy), [`sagearc/coordinator-pd-decode`](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-decode), [`release-1.1`](https://github.com/KundanDhage/llm-d-router/tree/release-1.1), [`release-1.0`](https://github.com/KundanDhage/llm-d-router/tree/release-1.0), [+16 more](https://github.com/KundanDhage/llm-d-router/branches) |
 | [maglev](https://github.com/KundanDhage/maglev) | [`OneBusAway/maglev`](https://github.com/OneBusAway/maglev) | [`verify-trips-for-location`](https://github.com/KundanDhage/maglev/tree/verify-trips-for-location), [`trips-for-location`](https://github.com/KundanDhage/maglev/tree/trips-for-location), [`specs`](https://github.com/KundanDhage/maglev/tree/specs), [`refactor/typed-trip-details-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-trip-details-tests), [`refactor/typed-shapes-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-shapes-tests), [`refactor/typed-id-list-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-id-list-tests), [`refactor/typed-entry-response`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-entry-response), [`refactor/typed-arrivals-and-departures-tests`](https://github.com/KundanDhage/maglev/tree/refactor%2Ftyped-arrivals-and-departures-tests), [+21 more](https://github.com/KundanDhage/maglev/branches) |
 | [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
 | [ollama](https://github.com/KundanDhage/ollama) | [`ollama/ollama`](https://github.com/ollama/ollama) | [`fix/mlx-qwen4-concurrent-garbled-context`](https://github.com/KundanDhage/ollama/tree/fix%2Fmlx-qwen4-concurrent-garbled-context) |
@@ -464,14 +467,50 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>llm-d</code> ← llm-d/llm-d (1 branches)</summary>
+<summary><code>llm-d</code> ← llm-d/llm-d (2 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/llm-d](https://github.com/KundanDhage/llm-d)
 - Upstream: [`llm-d/llm-d`](https://github.com/llm-d/llm-d)
 - Default: [`main`](https://github.com/KundanDhage/llm-d/tree/main)
 - All branches: [https://github.com/KundanDhage/llm-d/branches](https://github.com/KundanDhage/llm-d/branches)
 
-_Only the default branch on this fork._
+| Branch | Open |
+| --- | --- |
+| `issue-3390-gen-ai-conversation-id` | [tree](https://github.com/KundanDhage/llm-d/tree/issue-3390-gen-ai-conversation-id) · [compare](https://github.com/KundanDhage/llm-d/compare/main...issue-3390-gen-ai-conversation-id) |
+
+</details>
+
+<details>
+<summary><code>llm-d-router</code> ← llm-d/llm-d-router (25 branches)</summary>
+
+- Repo: [https://github.com/KundanDhage/llm-d-router](https://github.com/KundanDhage/llm-d-router)
+- Upstream: [`llm-d/llm-d-router`](https://github.com/llm-d/llm-d-router)
+- Default: [`main`](https://github.com/KundanDhage/llm-d-router/tree/main)
+- All branches: [https://github.com/KundanDhage/llm-d-router/branches](https://github.com/KundanDhage/llm-d-router/branches)
+
+| Branch | Open |
+| --- | --- |
+| `zetxqx/session-state-tenant-key` | [tree](https://github.com/KundanDhage/llm-d-router/tree/zetxqx%2Fsession-state-tenant-key) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...zetxqx%2Fsession-state-tenant-key) |
+| `sagearc/coordinator-pd-prefill-stream` | [tree](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-prefill-stream) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...sagearc%2Fcoordinator-pd-prefill-stream) |
+| `sagearc/coordinator-pd-pending-prefill` | [tree](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-pending-prefill) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...sagearc%2Fcoordinator-pd-pending-prefill) |
+| `sagearc/coordinator-pd-generate-body` | [tree](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-generate-body) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...sagearc%2Fcoordinator-pd-generate-body) |
+| `sagearc/coordinator-pd-envoy` | [tree](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-envoy) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...sagearc%2Fcoordinator-pd-envoy) |
+| `sagearc/coordinator-pd-decode` | [tree](https://github.com/KundanDhage/llm-d-router/tree/sagearc%2Fcoordinator-pd-decode) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...sagearc%2Fcoordinator-pd-decode) |
+| `release-1.1` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-1.1) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-1.1) |
+| `release-1.0` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-1.0) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-1.0) |
+| `release-0.11` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.11) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.11) |
+| `release-0.10` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.10) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.10) |
+| `release-0.8` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.8) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.8) |
+| `release-0.7` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.7) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.7) |
+| `release-0.6` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.6) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.6) |
+| `release-0.5` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.5) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.5) |
+| `release-0.4` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.4) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.4) |
+| `release-0.3` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.3) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.3) |
+| `release-0.2` | [tree](https://github.com/KundanDhage/llm-d-router/tree/release-0.2) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...release-0.2) |
+| `issue-3390-gen-ai-conversation-id` | [tree](https://github.com/KundanDhage/llm-d-router/tree/issue-3390-gen-ai-conversation-id) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...issue-3390-gen-ai-conversation-id) |
+| `fix/window-hash-metrics` | [tree](https://github.com/KundanDhage/llm-d-router/tree/fix%2Fwindow-hash-metrics) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...fix%2Fwindow-hash-metrics) |
+| `fix/hybrid-prefix-token-boundaries` | [tree](https://github.com/KundanDhage/llm-d-router/tree/fix%2Fhybrid-prefix-token-boundaries) · [compare](https://github.com/KundanDhage/llm-d-router/compare/main...fix%2Fhybrid-prefix-token-boundaries) |
+| … | [see all 25 branches](https://github.com/KundanDhage/llm-d-router/branches) |
 
 </details>
 
@@ -623,4 +662,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-25 14:58 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-25 15:28 UTC.</sub>
