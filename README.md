@@ -608,4 +608,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-25 07:49 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-25 08:19 UTC.</sub>
