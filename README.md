@@ -38,7 +38,7 @@ Merged pull requests landed in these projects:
 | PR | Where |
 | --- | --- |
 | [docs(observability): sample sessions by gen_ai.conversation.id](https://github.com/llm-d/llm-d/pull/3398) | `llm-d/llm-d` |
-| [feat(tracing): set gen_ai.conversation.id for session fairness sources](https://github.com/llm-d/llm-d-router/pull/6089) | `llm-d/llm-d-router` |
+| [feat(tracing): resolve gen_ai.conversation.id from session sources](https://github.com/llm-d/llm-d-router/pull/6089) | `llm-d/llm-d-router` |
 | [image: continue credential lookup after per-UID auth.json permission denied](https://github.com/podman-container-tools/container-libs/pull/1461) | `podman-container-tools/container-libs` |
 | [feat(parallel): add web fetch component](https://github.com/deepset-ai/haystack-core-integrations/pull/4525) | `deepset-ai/haystack-core-integrations` |
 | [www: support bcrypt and other htpasswd hashes in HTPasswdAuth](https://github.com/buildbot/buildbot/pull/9443) | `buildbot/buildbot` |
@@ -662,4 +662,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-29 07:31 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-29 08:01 UTC.</sub>
