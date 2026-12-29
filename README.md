@@ -37,6 +37,7 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
+| [image: continue credential lookup after per-UID auth.json permission denied](https://github.com/podman-container-tools/container-libs/pull/1461) | `podman-container-tools/container-libs` |
 | [feat(parallel): add web fetch component](https://github.com/deepset-ai/haystack-core-integrations/pull/4525) | `deepset-ai/haystack-core-integrations` |
 | [www: support bcrypt and other htpasswd hashes in HTPasswdAuth](https://github.com/buildbot/buildbot/pull/9443) | `buildbot/buildbot` |
 | [feat(tracing): set gen_ai.conversation.id for session fairness sources](https://github.com/llm-d/llm-d-router/pull/6089) | `llm-d/llm-d-router` |
@@ -48,7 +49,6 @@ Merged pull requests landed in these projects:
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA feature gate mapping](https://github.com/openshift/cluster-olm-operator/pull/288) | `openshift/cluster-olm-operator` |
 | [storage: ignore symlink permission bits in system check](https://github.com/podman-container-tools/container-libs/pull/1466) | `podman-container-tools/container-libs` |
 | [RFE-10219: Reject conflicting Image Registry storage backends](https://github.com/openshift/api/pull/3231) | `openshift/api` |
-| [image: continue credential lookup after per-UID auth.json permission denied](https://github.com/podman-container-tools/container-libs/pull/1461) | `podman-container-tools/container-libs` |
 | [OCPBUGS-147389: Suppress dry-run all-clear when required images are missing from cache](https://github.com/openshift/oc-mirror/pull/1662) | `openshift/oc-mirror` |
 | [feat(evaluation): record conversation termination reason in eval results](https://github.com/google/adk-python/pull/8416) | `google/adk-python` |
 | [mlxrunner: isolate qwen4 state on equal-length shared verifies](https://github.com/ollama/ollama/pull/20466) | `ollama/ollama` |
@@ -662,4 +662,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-29 05:29 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-29 06:00 UTC.</sub>
