@@ -37,8 +37,8 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
-| [www: support bcrypt and other htpasswd hashes in HTPasswdAuth](https://github.com/buildbot/buildbot/pull/9443) | `buildbot/buildbot` |
 | [feat(parallel): add web fetch component](https://github.com/deepset-ai/haystack-core-integrations/pull/4525) | `deepset-ai/haystack-core-integrations` |
+| [www: support bcrypt and other htpasswd hashes in HTPasswdAuth](https://github.com/buildbot/buildbot/pull/9443) | `buildbot/buildbot` |
 | [feat(tracing): set gen_ai.conversation.id for session fairness sources](https://github.com/llm-d/llm-d-router/pull/6089) | `llm-d/llm-d-router` |
 | [docs(observability): sample sessions by gen_ai.conversation.id](https://github.com/llm-d/llm-d/pull/3398) | `llm-d/llm-d` |
 | [OCPBUGS-150878: stop referencing FeatureGateNewOLM in feature gate mapper](https://github.com/openshift/cluster-olm-operator/pull/287) | `openshift/cluster-olm-operator` |
@@ -662,4 +662,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-29 04:29 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-29 04:59 UTC.</sub>
