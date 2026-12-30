@@ -9,7 +9,7 @@ Open source contributions: **OpenShift**, cloud-native, and AI tooling.
 | | Count |
 | --- | ---: |
 | Merged PRs | **9** |
-| Open PRs in progress | **21** |
+| Open PRs in progress | **22** |
 | Upstream projects touched | **21** |
 | Forks on my account | **34** |
 
@@ -33,10 +33,11 @@ Merged pull requests landed in these projects:
 ## PRs in progress
 
 <details>
-<summary>Click to expand (21)</summary>
+<summary>Click to expand (22)</summary>
 
 | PR | Where |
 | --- | --- |
+| [OCPBUGS-161873: Fix conflicting catalogd APIV1MetasHandler feature-gate flags](https://github.com/openshift/operator-framework-operator-controller/pull/885) | `openshift/operator-framework-operator-controller` |
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA gate check from OLMv1 QE tests](https://github.com/openshift/operator-framework-operator-controller/pull/884) | `openshift/operator-framework-operator-controller` |
 | [docs(observability): sample sessions by gen_ai.conversation.id](https://github.com/llm-d/llm-d/pull/3398) | `llm-d/llm-d` |
 | [feat(tracing): resolve gen_ai.conversation.id from session sources](https://github.com/llm-d/llm-d-router/pull/6089) | `llm-d/llm-d-router` |
@@ -120,7 +121,7 @@ Merged pull requests landed in these projects:
 | [oc-mirror](https://github.com/KundanDhage/oc-mirror) | [`openshift/oc-mirror`](https://github.com/openshift/oc-mirror) | [`fix/ocpbugs-147389-dryrun-conflicting-proceed`](https://github.com/KundanDhage/oc-mirror/tree/fix%2Focpbugs-147389-dryrun-conflicting-proceed) |
 | [ollama](https://github.com/KundanDhage/ollama) | [`ollama/ollama`](https://github.com/ollama/ollama) | [`fix/mlx-qwen4-concurrent-garbled-context`](https://github.com/KundanDhage/ollama/tree/fix%2Fmlx-qwen4-concurrent-garbled-context) |
 | [openshift-docs](https://github.com/KundanDhage/openshift-docs) | [`openshift/openshift-docs`](https://github.com/openshift/openshift-docs) | [branches](https://github.com/KundanDhage/openshift-docs/branches) |
-| [operator-framework-operator-controller](https://github.com/KundanDhage/operator-framework-operator-controller) | [`openshift/operator-framework-operator-controller`](https://github.com/openshift/operator-framework-operator-controller) | [`OCPBUGS-150879-remove-webhook-featuregate`](https://github.com/KundanDhage/operator-framework-operator-controller/tree/OCPBUGS-150879-remove-webhook-featuregate) |
+| [operator-framework-operator-controller](https://github.com/KundanDhage/operator-framework-operator-controller) | [`openshift/operator-framework-operator-controller`](https://github.com/openshift/operator-framework-operator-controller) | [`OCPBUGS-161873-fix-catalogd-feature-gates`](https://github.com/KundanDhage/operator-framework-operator-controller/tree/OCPBUGS-161873-fix-catalogd-feature-gates), [`OCPBUGS-150879-remove-webhook-featuregate`](https://github.com/KundanDhage/operator-framework-operator-controller/tree/OCPBUGS-150879-remove-webhook-featuregate) |
 | [pipecd](https://github.com/KundanDhage/pipecd) | [`pipe-cd/pipecd`](https://github.com/pipe-cd/pipecd) | [branches](https://github.com/KundanDhage/pipecd/branches) |
 | [pydantic-ai](https://github.com/KundanDhage/pydantic-ai) | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | [`fix/tool-output-limits-attachments`](https://github.com/KundanDhage/pydantic-ai/tree/fix%2Ftool-output-limits-attachments) |
 | [smolagents](https://github.com/KundanDhage/smolagents) | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | [`fix/run-result-token-usage-reset-false`](https://github.com/KundanDhage/smolagents/tree/fix%2Frun-result-token-usage-reset-false), [`fix/planning-missing-token-usage-none`](https://github.com/KundanDhage/smolagents/tree/fix%2Fplanning-missing-token-usage-none), [`fix/litellm-retired-default-model`](https://github.com/KundanDhage/smolagents/tree/fix%2Flitellm-retired-default-model) |
@@ -589,7 +590,7 @@ _Only the default branch on this fork._
 </details>
 
 <details>
-<summary><code>operator-framework-operator-controller</code> ← openshift/operator-framework-operator-controller (2 branches)</summary>
+<summary><code>operator-framework-operator-controller</code> ← openshift/operator-framework-operator-controller (3 branches)</summary>
 
 - Repo: [https://github.com/KundanDhage/operator-framework-operator-controller](https://github.com/KundanDhage/operator-framework-operator-controller)
 - Upstream: [`openshift/operator-framework-operator-controller`](https://github.com/openshift/operator-framework-operator-controller)
@@ -598,6 +599,7 @@ _Only the default branch on this fork._
 
 | Branch | Open |
 | --- | --- |
+| `OCPBUGS-161873-fix-catalogd-feature-gates` | [tree](https://github.com/KundanDhage/operator-framework-operator-controller/tree/OCPBUGS-161873-fix-catalogd-feature-gates) · [compare](https://github.com/KundanDhage/operator-framework-operator-controller/compare/main...OCPBUGS-161873-fix-catalogd-feature-gates) |
 | `OCPBUGS-150879-remove-webhook-featuregate` | [tree](https://github.com/KundanDhage/operator-framework-operator-controller/tree/OCPBUGS-150879-remove-webhook-featuregate) · [compare](https://github.com/KundanDhage/operator-framework-operator-controller/compare/main...OCPBUGS-150879-remove-webhook-featuregate) |
 
 </details>
@@ -662,4 +664,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-30 09:13 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-30 09:43 UTC.</sub>
