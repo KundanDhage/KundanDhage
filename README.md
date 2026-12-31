@@ -37,10 +37,10 @@ Merged pull requests landed in these projects:
 
 | PR | Where |
 | --- | --- |
+| [feat(tracing): resolve gen_ai.conversation.id from session sources](https://github.com/llm-d/llm-d-router/pull/6089) | `llm-d/llm-d-router` |
 | [OCPBUGS-161873: Fix conflicting catalogd APIV1MetasHandler feature-gate flags](https://github.com/openshift/operator-framework-operator-controller/pull/885) | `openshift/operator-framework-operator-controller` |
 | [OCPBUGS-150879: Remove NewOLMWebhookProviderOpenshiftServiceCA gate check from OLMv1 QE tests](https://github.com/openshift/operator-framework-operator-controller/pull/884) | `openshift/operator-framework-operator-controller` |
 | [docs(observability): sample sessions by gen_ai.conversation.id](https://github.com/llm-d/llm-d/pull/3398) | `llm-d/llm-d` |
-| [feat(tracing): resolve gen_ai.conversation.id from session sources](https://github.com/llm-d/llm-d-router/pull/6089) | `llm-d/llm-d-router` |
 | [image: continue credential lookup after per-UID auth.json permission denied](https://github.com/podman-container-tools/container-libs/pull/1461) | `podman-container-tools/container-libs` |
 | [feat(parallel): add web fetch component](https://github.com/deepset-ai/haystack-core-integrations/pull/4525) | `deepset-ai/haystack-core-integrations` |
 | [www: support bcrypt and other htpasswd hashes in HTPasswdAuth](https://github.com/buildbot/buildbot/pull/9443) | `buildbot/buildbot` |
@@ -664,4 +664,4 @@ _Only the default branch on this fork._
 
 </details>
 
-<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-31 06:16 UTC.</sub>
+<sub>Counts exclude PRs on personal forks. Last updated: 2026-12-31 06:47 UTC.</sub>
